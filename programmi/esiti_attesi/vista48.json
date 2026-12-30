@@ -1,0 +1,27 @@
+{
+ "linea": {
+  "r": 0.719,
+  "senza_medie": 0.709,
+  "dettaglio": 0.309
+ },
+ "catena": {
+  "r": 0.697,
+  "senza_medie": 0.676,
+  "dettaglio": 0.218
+ },
+ "pianta": {
+  "r": 0.633,
+  "senza_medie": 0.385,
+  "dettaglio": -0.067
+ },
+ "linea 1 (Northern)": {
+  "r": 0.572,
+  "senza_medie": 0.295,
+  "dettaglio": -0.167
+ },
+ "caso, senza medie": {
+  "95%": 0.28,
+  "massimo": 0.49,
+  "posti": 40
+ }
+}

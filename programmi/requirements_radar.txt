@@ -1,0 +1,2 @@
+rasterio==1.5.0
+sarpy==2.0.1

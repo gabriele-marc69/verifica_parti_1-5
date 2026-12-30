@@ -1,0 +1,404 @@
+{
+ "7": {
+  "righe": 449,
+  "mappa": {
+   "r_fermo": 0.789,
+   "r": 0.791,
+   "spostamento": [
+    1,
+    0.0
+   ],
+   "caso95": 0.256,
+   "caso_massimo": 0.617,
+   "p": 0.0015,
+   "prove": 656
+  },
+  "una": 0.753,
+  "fra_due_nostre": 0.903,
+  "spostamento_dichiarato": 0.746,
+  "superficie": {
+   "r_fermo": 0.693,
+   "r": 0.7,
+   "spostamento": [
+    1,
+    0.0
+   ],
+   "caso95": 0.257,
+   "caso_massimo": 0.517,
+   "p": 0.0015,
+   "prove": 656
+  },
+  "altre_distanze": {
+   "1": 0.72,
+   "3": 0.695,
+   "4": 0.693
+  },
+  "colonne": {
+   "r": 0.769,
+   "caso95": 0.526,
+   "caso_massimo": 0.64,
+   "p": 0.0238
+  },
+  "bordo_opposto": {
+   "r": -0.04,
+   "altre_righe_massimo": 0.07,
+   "altre_righe": 59,
+   "parte_della_mappa": 0.09
+  },
+  "andamento": {
+   "1": -0.51,
+   "2": 0.97,
+   "3": 0.54,
+   "4": 0.32
+  },
+  "discesa": {
+   "pubblicata": {
+    "meta": 0.71,
+    "fondo": 0.06
+   },
+   "catena": {
+    "meta": 0.75,
+    "fondo": 0.13
+   },
+   "superficie": {
+    "meta": null,
+    "fondo": 0.92
+   }
+  }
+ },
+ "13": {
+  "righe": 449,
+  "mappa": {
+   "r_fermo": 0.758,
+   "r": 0.758,
+   "spostamento": [
+    1,
+    0.0
+   ],
+   "caso95": 0.251,
+   "caso_massimo": 0.438,
+   "p": 0.0015,
+   "prove": 656
+  },
+  "una": 0.719,
+  "fra_due_nostre": 0.897,
+  "spostamento_dichiarato": 0.706,
+  "superficie": {
+   "r_fermo": 0.679,
+   "r": 0.681,
+   "spostamento": [
+    1,
+    0.0
+   ],
+   "caso95": 0.254,
+   "caso_massimo": 0.392,
+   "p": 0.0015,
+   "prove": 656
+  },
+  "altre_distanze": {
+   "1": 0.694,
+   "3": 0.662,
+   "4": 0.658
+  },
+  "colonne": {
+   "r": 0.7,
+   "caso95": 0.493,
+   "caso_massimo": 0.578,
+   "p": 0.0238
+  },
+  "bordo_opposto": {
+   "r": -0.03,
+   "altre_righe_massimo": 0.03,
+   "altre_righe": 59,
+   "parte_della_mappa": 0.09
+  },
+  "andamento": {
+   "1": -0.45,
+   "2": 0.98,
+   "3": 0.53,
+   "4": 0.29
+  },
+  "discesa": {
+   "pubblicata": {
+    "meta": 0.8,
+    "fondo": 0.3
+   },
+   "catena": {
+    "meta": 0.75,
+    "fondo": 0.13
+   },
+   "superficie": {
+    "meta": null,
+    "fondo": 0.93
+   }
+  }
+ },
+ "9": {
+  "righe": 134,
+  "mappa": {
+   "r_fermo": 0.747,
+   "r": 0.755,
+   "spostamento": [
+    0,
+    1.0
+   ],
+   "caso95": 0.214,
+   "caso_massimo": 0.471,
+   "p": 0.0015,
+   "prove": 656
+  },
+  "una": 0.582,
+  "fra_due_nostre": 0.511,
+  "spostamento_dichiarato": 0.606,
+  "superficie": {
+   "r_fermo": 0.676,
+   "r": 0.676,
+   "spostamento": [
+    0,
+    1.0
+   ],
+   "caso95": 0.207,
+   "caso_massimo": 0.382,
+   "p": 0.0015,
+   "prove": 656
+  },
+  "altre_distanze": {
+   "1": 0.586,
+   "3": 0.722,
+   "4": 0.723
+  },
+  "colonne": {
+   "r": 0.757,
+   "caso95": 0.601,
+   "caso_massimo": 0.655,
+   "p": 0.0238
+  },
+  "bordo_opposto": {
+   "r": 0.18,
+   "altre_righe_massimo": 0.1,
+   "altre_righe": 59,
+   "parte_della_mappa": 0.25
+  },
+  "andamento": {
+   "1": -0.22,
+   "2": 1.0,
+   "3": 0.7,
+   "4": 0.54
+  },
+  "discesa": {
+   "pubblicata": {
+    "meta": 0.68,
+    "fondo": 0.12
+   },
+   "catena": {
+    "meta": 0.69,
+    "fondo": 0.12
+   },
+   "superficie": {
+    "meta": null,
+    "fondo": 0.89
+   }
+  }
+ },
+ "10": {
+  "righe": 655,
+  "mappa": {
+   "r_fermo": 0.664,
+   "r": 0.674,
+   "spostamento": [
+    0,
+    1.0
+   ],
+   "caso95": 0.163,
+   "caso_massimo": 0.35,
+   "p": 0.0015,
+   "prove": 656
+  },
+  "una": 0.579,
+  "fra_due_nostre": 0.637,
+  "spostamento_dichiarato": 0.636,
+  "superficie": {
+   "r_fermo": 0.617,
+   "r": 0.635,
+   "spostamento": [
+    0,
+    2.0
+   ],
+   "caso95": 0.157,
+   "caso_massimo": 0.297,
+   "p": 0.0015,
+   "prove": 656
+  },
+  "altre_distanze": {
+   "1": 0.56,
+   "3": 0.63,
+   "4": 0.589
+  },
+  "colonne": {
+   "r": 0.747,
+   "caso95": 0.431,
+   "caso_massimo": 0.556,
+   "p": 0.0238
+  },
+  "bordo_opposto": {
+   "r": 0.18,
+   "altre_righe_massimo": 0.08,
+   "altre_righe": 59,
+   "parte_della_mappa": 0.29
+  },
+  "andamento": {
+   "1": -0.22,
+   "2": 0.95,
+   "3": 0.68,
+   "4": 0.44
+  },
+  "discesa": {
+   "pubblicata": {
+    "meta": 0.68,
+    "fondo": 0.18
+   },
+   "catena": {
+    "meta": 0.69,
+    "fondo": 0.1
+   },
+   "superficie": {
+    "meta": null,
+    "fondo": 0.93
+   }
+  }
+ },
+ "11": {
+  "righe": 128,
+  "mappa": {
+   "r_fermo": 0.725,
+   "r": 0.752,
+   "spostamento": [
+    0,
+    3.0
+   ],
+   "caso95": 0.178,
+   "caso_massimo": 0.468,
+   "p": 0.0015,
+   "prove": 656
+  },
+  "una": 0.666,
+  "fra_due_nostre": 0.696,
+  "spostamento_dichiarato": 0.712,
+  "superficie": {
+   "r_fermo": 0.69,
+   "r": 0.704,
+   "spostamento": [
+    0,
+    2.0
+   ],
+   "caso95": 0.191,
+   "caso_massimo": 0.35,
+   "p": 0.0015,
+   "prove": 656
+  },
+  "altre_distanze": {
+   "1": 0.649,
+   "3": 0.768,
+   "4": 0.736
+  },
+  "colonne": {
+   "r": 0.534,
+   "caso95": 0.367,
+   "caso_massimo": 0.46,
+   "p": 0.0238
+  },
+  "bordo_opposto": {
+   "r": 0.21,
+   "altre_righe_massimo": 0.07,
+   "altre_righe": 59,
+   "parte_della_mappa": 0.29
+  },
+  "andamento": {
+   "1": -0.36,
+   "2": 0.98,
+   "3": 0.82,
+   "4": 0.63
+  },
+  "discesa": {
+   "pubblicata": {
+    "meta": 0.66,
+    "fondo": 0.19
+   },
+   "catena": {
+    "meta": 0.7,
+    "fondo": 0.12
+   },
+   "superficie": {
+    "meta": null,
+    "fondo": 0.92
+   }
+  }
+ },
+ "6": {
+  "righe": 290,
+  "mappa": {
+   "r_fermo": 0.64,
+   "r": 0.648,
+   "spostamento": [
+    2,
+    1.0
+   ],
+   "caso95": 0.19,
+   "caso_massimo": 0.317,
+   "p": 0.0015,
+   "prove": 656
+  },
+  "una": 0.555,
+  "fra_due_nostre": 0.612,
+  "spostamento_dichiarato": 0.463,
+  "superficie": {
+   "r_fermo": 0.579,
+   "r": 0.586,
+   "spostamento": [
+    2,
+    0.0
+   ],
+   "caso95": 0.176,
+   "caso_massimo": 0.27,
+   "p": 0.0015,
+   "prove": 656
+  },
+  "altre_distanze": {
+   "1": 0.539,
+   "3": 0.597,
+   "4": 0.592
+  },
+  "colonne": {
+   "r": 0.498,
+   "caso95": 0.262,
+   "caso_massimo": 0.4,
+   "p": 0.0238
+  },
+  "bordo_opposto": {
+   "r": -0.0,
+   "altre_righe_massimo": 0.19,
+   "altre_righe": 59,
+   "parte_della_mappa": 0.08
+  },
+  "andamento": {
+   "1": 0.46,
+   "2": 0.99,
+   "3": 0.81,
+   "4": 0.65
+  },
+  "discesa": {
+   "pubblicata": {
+    "meta": 0.65,
+    "fondo": 0.07
+   },
+   "catena": {
+    "meta": 0.64,
+    "fondo": 0.09
+   },
+   "superficie": {
+    "meta": null,
+    "fondo": 0.67
+   }
+  }
+ }
+}

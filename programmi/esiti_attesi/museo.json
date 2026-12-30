@@ -1,0 +1,71 @@
+{
+ "29": {
+  "data_della_ripresa": "museo demolito",
+  "profondita_px": [
+   376.0,
+   508.0
+  ],
+  "somiglianza": {
+   "museo demolito": {
+    "mappa_intera": 0.67,
+    "fascia_edificio": 0.74
+   },
+   "museo intero": {
+    "mappa_intera": 0.55,
+    "fascia_edificio": 0.45
+   }
+  },
+  "contrasto_sd": -0.6,
+  "p": 0.942,
+  "allineamento": [
+   0,
+   -12
+  ]
+ },
+ "36": {
+  "data_della_ripresa": "museo intero",
+  "profondita_px": [
+   420.0,
+   552.0
+  ],
+  "somiglianza": {
+   "museo demolito": {
+    "mappa_intera": 0.44,
+    "fascia_edificio": 0.2
+   },
+   "museo intero": {
+    "mappa_intera": 0.61,
+    "fascia_edificio": 0.57
+   }
+  },
+  "contrasto_sd": 1.7,
+  "p": 0.003,
+  "allineamento": [
+   6,
+   0
+  ]
+ },
+ "32": {
+  "data_della_ripresa": "museo intero",
+  "profondita_px": [
+   104.0,
+   848.0
+  ],
+  "somiglianza": {
+   "museo demolito": {
+    "mappa_intera": 0.55,
+    "fascia_edificio": 0.55
+   },
+   "museo intero": {
+    "mappa_intera": 0.81,
+    "fascia_edificio": 0.82
+   }
+  },
+  "contrasto_sd": 2.55,
+  "p": 0.001,
+  "allineamento": [
+   3,
+   0
+  ]
+ }
+}

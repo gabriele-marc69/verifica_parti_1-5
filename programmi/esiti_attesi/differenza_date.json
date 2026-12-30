@@ -1,0 +1,14 @@
+{
+ "tutta l'area": {
+  "r": 0.234,
+  "caso95": 0.073,
+  "caso_massimo": 0.197,
+  "p": 0.0033
+ },
+ "senza il museo": {
+  "r": 0.191,
+  "caso95": 0.075,
+  "caso_massimo": 0.145,
+  "p": 0.0033
+ }
+}

@@ -1,0 +1,431 @@
+{
+ "29": {
+  "r_fermo": 0.879,
+  "r": 0.88,
+  "spostamento": [
+   0,
+   0.26
+  ],
+  "caso95": 0.404,
+  "caso_massimo": 0.686,
+  "p": 0.001,
+  "prove": 1008,
+  "una": 0.857,
+  "fra_due_nostre": 0.93,
+  "superficie": {
+   "r_fermo": 0.871,
+   "r": 0.872,
+   "spostamento": [
+    0,
+    0.26
+   ],
+   "caso95": 0.393,
+   "caso_massimo": 0.646,
+   "p": 0.001,
+   "prove": 1008
+  },
+  "colonne": {
+   "r": 0.696,
+   "caso95": 0.318,
+   "caso_massimo": 0.395,
+   "p": 0.0208
+  },
+  "catena_superficie": 0.961,
+  "N": 5366,
+  "W_bin": 429,
+  "B_shift_bin": 2,
+  "posizioni": 5366,
+  "passo_azimut_m": 0.2649,
+  "parte_visibile": 0.51
+ },
+ "30": {
+  "r_fermo": 0.882,
+  "r": 0.885,
+  "spostamento": [
+   0,
+   0.74
+  ],
+  "caso95": 0.242,
+  "caso_massimo": 0.637,
+  "p": 0.0009,
+  "prove": 1096,
+  "una": 0.855,
+  "fra_due_nostre": 0.92,
+  "superficie": {
+   "r_fermo": 0.873,
+   "r": 0.874,
+   "spostamento": [
+    0,
+    0.74
+   ],
+   "caso95": 0.245,
+   "caso_massimo": 0.617,
+   "p": 0.0009,
+   "prove": 1096
+  },
+  "colonne": {
+   "r": 0.283,
+   "caso95": 0.26,
+   "caso_massimo": 0.27,
+   "p": 0.0227
+  },
+  "catena_superficie": 0.966,
+  "N": 5744,
+  "W_bin": 517,
+  "B_shift_bin": 2,
+  "posizioni": 2068,
+  "passo_azimut_m": 0.2649,
+  "parte_visibile": 0.6
+ },
+ "31": {
+  "r_fermo": 0.787,
+  "r": 0.788,
+  "spostamento": [
+   1,
+   -0.25
+  ],
+  "caso95": 0.392,
+  "caso_massimo": 0.625,
+  "p": 0.0016,
+  "prove": 620,
+  "una": 0.777,
+  "fra_due_nostre": 0.95,
+  "superficie": {
+   "r_fermo": 0.742,
+   "r": 0.745,
+   "spostamento": [
+    0,
+    0.5
+   ],
+   "caso95": 0.321,
+   "caso_massimo": 0.509,
+   "p": 0.0016,
+   "prove": 620
+  },
+  "colonne": {
+   "r": 0.9,
+   "caso95": 0.347,
+   "caso_massimo": 0.584,
+   "p": 0.0227
+  },
+  "catena_superficie": 0.887,
+  "N": 3296,
+  "W_bin": 320,
+  "B_shift_bin": 2,
+  "posizioni": 3296,
+  "passo_azimut_m": 0.2498,
+  "parte_visibile": 0.88
+ },
+ "32": {
+  "r_fermo": 0.888,
+  "r": 0.888,
+  "spostamento": [
+   -1,
+   -0.5
+  ],
+  "caso95": 0.492,
+  "caso_massimo": 0.744,
+  "p": 0.0013,
+  "prove": 788,
+  "una": 0.878,
+  "fra_due_nostre": 0.956,
+  "superficie": {
+   "r_fermo": 0.88,
+   "r": 0.883,
+   "spostamento": [
+    -2,
+    -1.0
+   ],
+   "caso95": 0.439,
+   "caso_massimo": 0.685,
+   "p": 0.0013,
+   "prove": 788
+  },
+  "colonne": {
+   "r": 0.86,
+   "caso95": 0.347,
+   "caso_massimo": 0.446,
+   "p": 0.0227
+  },
+  "catena_superficie": 0.939,
+  "N": 4408,
+  "W_bin": 458,
+  "B_shift_bin": 2,
+  "posizioni": 4408,
+  "passo_azimut_m": 0.2499,
+  "parte_visibile": 0.65
+ },
+ "33": {
+  "r_fermo": 0.767,
+  "r": 0.767,
+  "spostamento": [
+   0,
+   0.36
+  ],
+  "caso95": 0.135,
+  "caso_massimo": 0.269,
+  "p": 0.0015,
+  "prove": 656,
+  "una": 0.747,
+  "fra_due_nostre": 0.925,
+  "superficie": {
+   "r_fermo": 0.722,
+   "r": 0.725,
+   "spostamento": [
+    -1,
+    0.36
+   ],
+   "caso95": 0.126,
+   "caso_massimo": 0.247,
+   "p": 0.0015,
+   "prove": 656
+  },
+  "colonne": {
+   "r": 0.534,
+   "caso95": 0.197,
+   "caso_massimo": 0.321,
+   "p": 0.0208
+  },
+  "catena_superficie": 0.884,
+  "N": 3828,
+  "W_bin": 406,
+  "B_shift_bin": 2,
+  "posizioni": 2641,
+  "passo_azimut_m": 0.2498,
+  "parte_visibile": 0.87
+ },
+ "34": {
+  "r_fermo": 0.786,
+  "r": 0.788,
+  "spostamento": [
+   0,
+   0.35
+  ],
+  "caso95": 0.287,
+  "caso_massimo": 0.44,
+  "p": 0.0012,
+  "prove": 812,
+  "una": 0.762,
+  "fra_due_nostre": 0.929,
+  "superficie": {
+   "r_fermo": 0.743,
+   "r": 0.743,
+   "spostamento": [
+    0,
+    0.0
+   ],
+   "caso95": 0.254,
+   "caso_massimo": 0.378,
+   "p": 0.0012,
+   "prove": 812
+  },
+  "colonne": {
+   "r": 0.636,
+   "caso95": 0.293,
+   "caso_massimo": 0.333,
+   "p": 0.0217
+  },
+  "catena_superficie": 0.888,
+  "N": 4318,
+  "W_bin": 458,
+  "B_shift_bin": 2,
+  "posizioni": 3109,
+  "passo_azimut_m": 0.2498,
+  "parte_visibile": 0.69
+ },
+ "35": {
+  "r_fermo": 0.788,
+  "r": 0.788,
+  "spostamento": [
+   -1,
+   0.0
+  ],
+  "caso95": 0.219,
+  "caso_massimo": 0.399,
+  "p": 0.0013,
+  "prove": 744,
+  "una": 0.768,
+  "fra_due_nostre": 0.948,
+  "superficie": {
+   "r_fermo": 0.733,
+   "r": 0.736,
+   "spostamento": [
+    -1,
+    0.25
+   ],
+   "caso95": 0.203,
+   "caso_massimo": 0.334,
+   "p": 0.0013,
+   "prove": 744
+  },
+  "colonne": {
+   "r": 0.751,
+   "caso95": 0.634,
+   "caso_massimo": 0.656,
+   "p": 0.0208
+  },
+  "catena_superficie": 0.946,
+  "N": 4156,
+  "W_bin": 403,
+  "B_shift_bin": 2,
+  "posizioni": 4156,
+  "passo_azimut_m": 0.2498,
+  "parte_visibile": 0.64
+ },
+ "36": {
+  "r_fermo": 0.89,
+  "r": 0.89,
+  "spostamento": [
+   0,
+   0.25
+  ],
+  "caso95": 0.243,
+  "caso_massimo": 0.452,
+  "p": 0.0016,
+  "prove": 620,
+  "una": 0.867,
+  "fra_due_nostre": 0.937,
+  "superficie": {
+   "r_fermo": 0.862,
+   "r": 0.864,
+   "spostamento": [
+    0,
+    0.25
+   ],
+   "caso95": 0.23,
+   "caso_massimo": 0.408,
+   "p": 0.0016,
+   "prove": 620
+  },
+  "colonne": {
+   "r": 0.396,
+   "caso95": 0.262,
+   "caso_massimo": 0.266,
+   "p": 0.0217
+  },
+  "catena_superficie": 0.946,
+  "N": 3340,
+  "W_bin": 347,
+  "B_shift_bin": 2,
+  "posizioni": 3340,
+  "passo_azimut_m": 0.2499,
+  "parte_visibile": 0.83
+ },
+ "38": {
+  "r_fermo": 0.928,
+  "r": 0.928,
+  "spostamento": [
+   0,
+   0.0
+  ],
+  "caso95": 0.41,
+  "caso_massimo": 0.684,
+  "p": 0.0021,
+  "prove": 476,
+  "una": 0.917,
+  "fra_due_nostre": 0.973,
+  "superficie": {
+   "r_fermo": 0.93,
+   "r": 0.93,
+   "spostamento": [
+    0,
+    0.0
+   ],
+   "caso95": 0.405,
+   "caso_massimo": 0.687,
+   "p": 0.0021,
+   "prove": 476
+  },
+  "colonne": {
+   "r": 0.643,
+   "caso95": 0.415,
+   "caso_massimo": 0.436,
+   "p": 0.0217
+  },
+  "catena_superficie": 0.978,
+  "N": 2953,
+  "W_bin": 219,
+  "B_shift_bin": 2,
+  "posizioni": 1654,
+  "passo_azimut_m": 0.2088,
+  "parte_visibile": 0.77
+ },
+ "24": {
+  "r_fermo": 0.789,
+  "r": 0.789,
+  "spostamento": [
+   0,
+   0.0
+  ],
+  "caso95": 0.295,
+  "caso_massimo": 0.414,
+  "p": 0.0023,
+  "prove": 428,
+  "una": 0.772,
+  "fra_due_nostre": 0.935,
+  "superficie": {
+   "r_fermo": 0.768,
+   "r": 0.769,
+   "spostamento": [
+    -1,
+    0.26
+   ],
+   "caso95": 0.294,
+   "caso_massimo": 0.383,
+   "p": 0.0023,
+   "prove": 428
+  },
+  "colonne": {
+   "r": 0.446,
+   "caso95": 0.29,
+   "caso_massimo": 0.363,
+   "p": 0.0217
+  },
+  "catena_superficie": 0.933,
+  "N": 3020,
+  "W_bin": 242,
+  "B_shift_bin": 2,
+  "posizioni": 3020,
+  "passo_azimut_m": 0.2553,
+  "parte_visibile": 0.99
+ },
+ "37": {
+  "r_fermo": 0.826,
+  "r": 0.826,
+  "spostamento": [
+   0,
+   -0.51
+  ],
+  "caso95": 0.305,
+  "caso_massimo": 0.465,
+  "p": 0.0012,
+  "prove": 860,
+  "una": 0.809,
+  "fra_due_nostre": 0.934,
+  "superficie": {
+   "r_fermo": 0.796,
+   "r": 0.797,
+   "spostamento": [
+    0,
+    0.26
+   ],
+   "caso95": 0.304,
+   "caso_massimo": 0.452,
+   "p": 0.0012,
+   "prove": 860
+  },
+  "colonne": {
+   "r": 0.313,
+   "caso95": 0.348,
+   "caso_massimo": 0.463,
+   "p": 0.1087
+  },
+  "catena_superficie": 0.946,
+  "N": 4306,
+  "W_bin": 344,
+  "B_shift_bin": 2,
+  "posizioni": 4306,
+  "passo_azimut_m": 0.2553,
+  "parte_visibile": 0.62
+ }
+}

@@ -1,0 +1,162 @@
+{
+ "31": {
+  "r_fermo": 0.27,
+  "r": 0.482,
+  "spostamento": [
+   -11,
+   -6.56
+  ],
+  "caso95": 0.21,
+  "caso_massimo": 0.369,
+  "p": 0.0016,
+  "prove": 620,
+  "superficie": {
+   "r_fermo": 0.249,
+   "r": 0.411,
+   "spostamento": [
+    -11,
+    -6.04
+   ],
+   "caso95": 0.189,
+   "caso_massimo": 0.322,
+   "p": 0.0016,
+   "prove": 620
+  },
+  "colonne": {
+   "r": 0.378,
+   "caso95": 0.244,
+   "caso_massimo": 0.448,
+   "p": 0.0682
+  },
+  "catena_superficie": 0.819,
+  "N": 6464,
+  "W_bin": 627,
+  "B_shift_bin": 3,
+  "posizioni": 6464,
+  "passo_azimut_m": 0.2625,
+  "parte_visibile": 1.0,
+  "museo": {
+   "pubblicata": 1.02,
+   "nostro": -0.25
+  }
+ },
+ "33": {
+  "r_fermo": 0.207,
+  "r": 0.265,
+  "spostamento": [
+   -5,
+   -8.66
+  ],
+  "caso95": 0.115,
+  "caso_massimo": 0.217,
+  "p": 0.0015,
+  "prove": 656,
+  "superficie": {
+   "r_fermo": 0.175,
+   "r": 0.232,
+   "spostamento": [
+    -5,
+    -8.4
+   ],
+   "caso95": 0.112,
+   "caso_massimo": 0.226,
+   "p": 0.0015,
+   "prove": 656
+  },
+  "colonne": {
+   "r": 0.297,
+   "caso95": 0.162,
+   "caso_massimo": 0.203,
+   "p": 0.0208
+  },
+  "catena_superficie": 0.844,
+  "N": 6464,
+  "W_bin": 685,
+  "B_shift_bin": 3,
+  "posizioni": 6464,
+  "passo_azimut_m": 0.2625,
+  "parte_visibile": 1.0,
+  "museo": {
+   "pubblicata": 1.46,
+   "nostro": 0.15
+  }
+ },
+ "34": {
+  "r_fermo": 0.174,
+  "r": 0.186,
+  "spostamento": [
+   4,
+   -14.7
+  ],
+  "caso95": 0.181,
+  "caso_massimo": 0.234,
+  "p": 0.0443,
+  "prove": 812,
+  "superficie": {
+   "r_fermo": 0.115,
+   "r": 0.125,
+   "spostamento": [
+    8,
+    0.53
+   ],
+   "caso95": 0.197,
+   "caso_massimo": 0.262,
+   "p": 0.2558,
+   "prove": 812
+  },
+  "colonne": {
+   "r": 0.096,
+   "caso95": 0.256,
+   "caso_massimo": 0.401,
+   "p": 0.5
+  },
+  "catena_superficie": 0.803,
+  "N": 6464,
+  "W_bin": 685,
+  "B_shift_bin": 3,
+  "posizioni": 6464,
+  "passo_azimut_m": 0.2625,
+  "parte_visibile": 1.0
+ },
+ "35": {
+  "r_fermo": 0.309,
+  "r": 0.372,
+  "spostamento": [
+   0,
+   -11.55
+  ],
+  "caso95": 0.132,
+  "caso_massimo": 0.23,
+  "p": 0.0013,
+  "prove": 744,
+  "superficie": {
+   "r_fermo": 0.265,
+   "r": 0.308,
+   "spostamento": [
+    0,
+    -7.88
+   ],
+   "caso95": 0.125,
+   "caso_massimo": 0.2,
+   "p": 0.0013,
+   "prove": 744
+  },
+  "colonne": {
+   "r": 0.061,
+   "caso95": 0.244,
+   "caso_massimo": 0.312,
+   "p": 0.3958
+  },
+  "catena_superficie": 0.874,
+  "N": 6464,
+  "W_bin": 627,
+  "B_shift_bin": 3,
+  "posizioni": 6464,
+  "passo_azimut_m": 0.2625,
+  "parte_visibile": 1.0,
+  "museo": {
+   "pubblicata": 1.87,
+   "nostro": -0.24
+  }
+ }
+}

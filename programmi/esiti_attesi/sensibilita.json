@@ -1,0 +1,446 @@
+{
+ "0.0": {
+  "iceye/umbra0308": {
+   "r_fermo": 0.007,
+   "r": 0.025,
+   "spostamento": [
+    -4,
+    15.0
+   ],
+   "caso95": 0.044,
+   "caso_massimo": 0.073,
+   "p": 0.7778,
+   "prove": 620
+  },
+  "iceye/cap0916": {
+   "r_fermo": 0.017,
+   "r": 0.036,
+   "spostamento": [
+    -5,
+    15.0
+   ],
+   "caso95": 0.042,
+   "caso_massimo": 0.051,
+   "p": 0.2013,
+   "prove": 620
+  },
+  "iceye/cap1004": {
+   "r_fermo": -0.003,
+   "r": 0.032,
+   "spostamento": [
+    5,
+    -3.0
+   ],
+   "caso95": 0.042,
+   "caso_massimo": 0.057,
+   "p": 0.3253,
+   "prove": 620
+  },
+  "umbra0308/cap0916": {
+   "r_fermo": 0.017,
+   "r": 0.036,
+   "spostamento": [
+    12,
+    7.0
+   ],
+   "caso95": 0.048,
+   "caso_massimo": 0.076,
+   "p": 0.2899,
+   "prove": 620
+  },
+  "umbra0308/cap1004": {
+   "r_fermo": -0.01,
+   "r": 0.028,
+   "spostamento": [
+    -12,
+    4.0
+   ],
+   "caso95": 0.046,
+   "caso_massimo": 0.069,
+   "p": 0.6312,
+   "prove": 620
+  },
+  "cap0916/cap1004": {
+   "r_fermo": 0.006,
+   "r": 0.053,
+   "spostamento": [
+    -3,
+    -15.0
+   ],
+   "caso95": 0.046,
+   "caso_massimo": 0.06,
+   "p": 0.0129,
+   "prove": 620
+  }
+ },
+ "0.002": {
+  "iceye/umbra0308": {
+   "r_fermo": 0.027,
+   "r": 0.04,
+   "spostamento": [
+    3,
+    1.0
+   ],
+   "caso95": 0.046,
+   "caso_massimo": 0.073,
+   "p": 0.1256,
+   "prove": 620
+  },
+  "iceye/cap0916": {
+   "r_fermo": 0.051,
+   "r": 0.053,
+   "spostamento": [
+    -1,
+    -1.0
+   ],
+   "caso95": 0.045,
+   "caso_massimo": 0.063,
+   "p": 0.0097,
+   "prove": 620
+  },
+  "iceye/cap1004": {
+   "r_fermo": 0.036,
+   "r": 0.052,
+   "spostamento": [
+    4,
+    -3.0
+   ],
+   "caso95": 0.044,
+   "caso_massimo": 0.061,
+   "p": 0.0193,
+   "prove": 620
+  },
+  "umbra0308/cap0916": {
+   "r_fermo": 0.036,
+   "r": 0.048,
+   "spostamento": [
+    12,
+    7.0
+   ],
+   "caso95": 0.049,
+   "caso_massimo": 0.077,
+   "p": 0.0564,
+   "prove": 620
+  },
+  "umbra0308/cap1004": {
+   "r_fermo": 0.013,
+   "r": 0.047,
+   "spostamento": [
+    5,
+    4.0
+   ],
+   "caso95": 0.049,
+   "caso_massimo": 0.078,
+   "p": 0.066,
+   "prove": 620
+  },
+  "cap0916/cap1004": {
+   "r_fermo": 0.044,
+   "r": 0.053,
+   "spostamento": [
+    -3,
+    -15.0
+   ],
+   "caso95": 0.047,
+   "caso_massimo": 0.06,
+   "p": 0.0129,
+   "prove": 620
+  }
+ },
+ "0.005": {
+  "iceye/umbra0308": {
+   "r_fermo": 0.06,
+   "r": 0.072,
+   "spostamento": [
+    2,
+    1.0
+   ],
+   "caso95": 0.049,
+   "caso_massimo": 0.089,
+   "p": 0.0048,
+   "prove": 620
+  },
+  "iceye/cap0916": {
+   "r_fermo": 0.093,
+   "r": 0.094,
+   "spostamento": [
+    -1,
+    -1.0
+   ],
+   "caso95": 0.048,
+   "caso_massimo": 0.08,
+   "p": 0.0016,
+   "prove": 620
+  },
+  "iceye/cap1004": {
+   "r_fermo": 0.083,
+   "r": 0.085,
+   "spostamento": [
+    0,
+    -2.0
+   ],
+   "caso95": 0.055,
+   "caso_massimo": 0.081,
+   "p": 0.0016,
+   "prove": 620
+  },
+  "umbra0308/cap0916": {
+   "r_fermo": 0.068,
+   "r": 0.071,
+   "spostamento": [
+    1,
+    -1.0
+   ],
+   "caso95": 0.054,
+   "caso_massimo": 0.076,
+   "p": 0.0032,
+   "prove": 620
+  },
+  "umbra0308/cap1004": {
+   "r_fermo": 0.049,
+   "r": 0.078,
+   "spostamento": [
+    5,
+    4.0
+   ],
+   "caso95": 0.054,
+   "caso_massimo": 0.09,
+   "p": 0.0032,
+   "prove": 620
+  },
+  "cap0916/cap1004": {
+   "r_fermo": 0.09,
+   "r": 0.094,
+   "spostamento": [
+    -1,
+    1.0
+   ],
+   "caso95": 0.052,
+   "caso_massimo": 0.073,
+   "p": 0.0016,
+   "prove": 620
+  }
+ },
+ "0.01": {
+  "iceye/umbra0308": {
+   "r_fermo": 0.111,
+   "r": 0.122,
+   "spostamento": [
+    2,
+    1.0
+   ],
+   "caso95": 0.063,
+   "caso_massimo": 0.111,
+   "p": 0.0016,
+   "prove": 620
+  },
+  "iceye/cap0916": {
+   "r_fermo": 0.154,
+   "r": 0.155,
+   "spostamento": [
+    -1,
+    -1.0
+   ],
+   "caso95": 0.065,
+   "caso_massimo": 0.108,
+   "p": 0.0016,
+   "prove": 620
+  },
+  "iceye/cap1004": {
+   "r_fermo": 0.151,
+   "r": 0.151,
+   "spostamento": [
+    -1,
+    0.0
+   ],
+   "caso95": 0.076,
+   "caso_massimo": 0.111,
+   "p": 0.0016,
+   "prove": 620
+  },
+  "umbra0308/cap0916": {
+   "r_fermo": 0.119,
+   "r": 0.122,
+   "spostamento": [
+    0,
+    -1.0
+   ],
+   "caso95": 0.065,
+   "caso_massimo": 0.092,
+   "p": 0.0016,
+   "prove": 620
+  },
+  "umbra0308/cap1004": {
+   "r_fermo": 0.106,
+   "r": 0.126,
+   "spostamento": [
+    5,
+    4.0
+   ],
+   "caso95": 0.073,
+   "caso_massimo": 0.107,
+   "p": 0.0016,
+   "prove": 620
+  },
+  "cap0916/cap1004": {
+   "r_fermo": 0.157,
+   "r": 0.159,
+   "spostamento": [
+    -1,
+    0.0
+   ],
+   "caso95": 0.069,
+   "caso_massimo": 0.105,
+   "p": 0.0016,
+   "prove": 620
+  }
+ },
+ "0.02": {
+  "iceye/umbra0308": {
+   "r_fermo": 0.2,
+   "r": 0.209,
+   "spostamento": [
+    1,
+    1.0
+   ],
+   "caso95": 0.096,
+   "caso_massimo": 0.145,
+   "p": 0.0016,
+   "prove": 620
+  },
+  "iceye/cap0916": {
+   "r_fermo": 0.254,
+   "r": 0.254,
+   "spostamento": [
+    0,
+    0.0
+   ],
+   "caso95": 0.098,
+   "caso_massimo": 0.159,
+   "p": 0.0016,
+   "prove": 620
+  },
+  "iceye/cap1004": {
+   "r_fermo": 0.257,
+   "r": 0.257,
+   "spostamento": [
+    0,
+    0.0
+   ],
+   "caso95": 0.112,
+   "caso_massimo": 0.158,
+   "p": 0.0016,
+   "prove": 620
+  },
+  "umbra0308/cap0916": {
+   "r_fermo": 0.209,
+   "r": 0.209,
+   "spostamento": [
+    0,
+    -1.0
+   ],
+   "caso95": 0.094,
+   "caso_massimo": 0.14,
+   "p": 0.0016,
+   "prove": 620
+  },
+  "umbra0308/cap1004": {
+   "r_fermo": 0.203,
+   "r": 0.209,
+   "spostamento": [
+    4,
+    3.0
+   ],
+   "caso95": 0.106,
+   "caso_massimo": 0.154,
+   "p": 0.0016,
+   "prove": 620
+  },
+  "cap0916/cap1004": {
+   "r_fermo": 0.264,
+   "r": 0.265,
+   "spostamento": [
+    -1,
+    0.0
+   ],
+   "caso95": 0.106,
+   "caso_massimo": 0.158,
+   "p": 0.0016,
+   "prove": 620
+  }
+ },
+ "0.05": {
+  "iceye/umbra0308": {
+   "r_fermo": 0.387,
+   "r": 0.393,
+   "spostamento": [
+    1,
+    1.0
+   ],
+   "caso95": 0.169,
+   "caso_massimo": 0.23,
+   "p": 0.0016,
+   "prove": 620
+  },
+  "iceye/cap0916": {
+   "r_fermo": 0.447,
+   "r": 0.447,
+   "spostamento": [
+    0,
+    0.0
+   ],
+   "caso95": 0.169,
+   "caso_massimo": 0.255,
+   "p": 0.0016,
+   "prove": 620
+  },
+  "iceye/cap1004": {
+   "r_fermo": 0.458,
+   "r": 0.458,
+   "spostamento": [
+    0,
+    0.0
+   ],
+   "caso95": 0.183,
+   "caso_massimo": 0.256,
+   "p": 0.0016,
+   "prove": 620
+  },
+  "umbra0308/cap0916": {
+   "r_fermo": 0.395,
+   "r": 0.395,
+   "spostamento": [
+    0,
+    0.0
+   ],
+   "caso95": 0.167,
+   "caso_massimo": 0.237,
+   "p": 0.0016,
+   "prove": 620
+  },
+  "umbra0308/cap1004": {
+   "r_fermo": 0.399,
+   "r": 0.399,
+   "spostamento": [
+    0,
+    0.0
+   ],
+   "caso95": 0.177,
+   "caso_massimo": 0.255,
+   "p": 0.0016,
+   "prove": 620
+  },
+  "cap0916/cap1004": {
+   "r_fermo": 0.466,
+   "r": 0.466,
+   "spostamento": [
+    0,
+    0.0
+   ],
+   "caso95": 0.18,
+   "caso_massimo": 0.257,
+   "p": 0.0016,
+   "prove": 620
+  }
+ }
+}

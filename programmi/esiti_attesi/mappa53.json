@@ -1,0 +1,20 @@
+{
+ "tratto_di_linea": [
+  0.379,
+  1.008
+ ],
+ "distanze_px": [
+  198,
+  768
+ ],
+ "luce, distanza 1": 0.646,
+ "luce, distanza 2": 0.553,
+ "luce, distanza 10": 0.419,
+ "azimut, distanza 1": 0.669,
+ "azimut, distanza 2": 0.6,
+ "azimut, distanza 10": 0.355,
+ "caso, linea in altri 40 posti": {
+  "95%": 0.24,
+  "massimo": 0.29
+ }
+}

@@ -1,0 +1,2334 @@
+{
+ "29": {
+  "ricetta intera": {
+   "r_fermo": 0.852,
+   "r": 0.853,
+   "spostamento": [
+    0,
+    0.26
+   ],
+   "caso95": 0.403,
+   "caso_massimo": 0.703,
+   "r_da_20m": 0.864,
+   "caso95_da_20m": 0.696,
+   "cima": 0.9,
+   "cima_pubblicata": 1.01,
+   "metri": 710,
+   "cella_m": 0.26,
+   "W": 429,
+   "B_shift": 2,
+   "posizioni": 5366
+  },
+  "spostamento dei pixel (dichiarato)": {
+   "r_fermo": 0.812,
+   "r": 0.813,
+   "spostamento": [
+    0,
+    -0.53
+   ],
+   "caso95": 0.362,
+   "caso_massimo": 0.506,
+   "r_da_20m": 0.831,
+   "caso95_da_20m": 0.59,
+   "cima": 1.38,
+   "cima_pubblicata": 1.01,
+   "metri": 710,
+   "cella_m": 0.26,
+   "W": 429,
+   "B_shift": 2,
+   "posizioni": 5366
+  },
+  "filtri B/2 (testo)": {
+   "r_fermo": 0.817,
+   "r": 0.817,
+   "spostamento": [
+    0,
+    0.0
+   ],
+   "caso95": 0.4,
+   "caso_massimo": 0.683,
+   "r_da_20m": 0.83,
+   "caso95_da_20m": 0.755,
+   "cima": 0.89,
+   "cima_pubblicata": 1.04,
+   "metri": 710,
+   "cella_m": 0.53,
+   "W": 2683,
+   "B_shift": 2,
+   "posizioni": 2682
+  },
+  "master e slave a 0,077 B (Fig. 7)": {
+   "r_fermo": 0.328,
+   "r": 0.544,
+   "spostamento": [
+    0,
+    6.36
+   ],
+   "caso95": 0.505,
+   "caso_massimo": 0.641,
+   "r_da_20m": 0.647,
+   "caso95_da_20m": 0.732,
+   "cima": 7.08,
+   "cima_pubblicata": 1.01,
+   "metri": 710,
+   "cella_m": 0.26,
+   "W": 429,
+   "B_shift": 413,
+   "posizioni": 5366
+  },
+  "tutto come dichiarato": {
+   "r_fermo": 0.265,
+   "r": 0.498,
+   "spostamento": [
+    1,
+    6.26
+   ],
+   "caso95": 0.554,
+   "caso_massimo": 0.711,
+   "r_da_20m": 0.567,
+   "caso95_da_20m": 0.713,
+   "cima": 7.11,
+   "cima_pubblicata": 0.94,
+   "metri": 710,
+   "cella_m": 0.63,
+   "W": 2683,
+   "B_shift": 413,
+   "posizioni": 2271
+  },
+  "295 posizioni lontane": {
+   "r_fermo": 0.054,
+   "r": 0.096,
+   "spostamento": [
+    5,
+    -12.42
+   ],
+   "caso95": 0.112,
+   "caso_massimo": 0.116,
+   "r_da_20m": 0.209,
+   "caso95_da_20m": 0.4,
+   "cima": 1.01,
+   "cima_pubblicata": 1.25,
+   "ricetta_intera_stessa_fascia": 0.174,
+   "metri": 37,
+   "cella_m": 0.26,
+   "W": 429,
+   "B_shift": 2,
+   "posizioni": 283
+  },
+  "295 posizioni vicine": {
+   "r_fermo": 0.576,
+   "r": 0.576,
+   "spostamento": [
+    0,
+    0.0
+   ],
+   "caso95": 0.319,
+   "caso_massimo": 0.563,
+   "r_da_20m": 0.594,
+   "caso95_da_20m": 0.698,
+   "cima": 0.82,
+   "cima_pubblicata": 0.73,
+   "metri": 703,
+   "cella_m": 4.82,
+   "W": 429,
+   "B_shift": 2,
+   "posizioni": 295
+  },
+  "bordi a coseno": {
+   "r_fermo": 0.029,
+   "r": 0.176,
+   "spostamento": [
+    1,
+    6.36
+   ],
+   "caso95": 0.602,
+   "caso_massimo": 0.764,
+   "r_da_20m": 0.281,
+   "caso95_da_20m": 0.78,
+   "cima": 412.62,
+   "cima_pubblicata": 1.01,
+   "metri": 710,
+   "cella_m": 0.26,
+   "W": 429,
+   "B_shift": 2,
+   "posizioni": 5366
+  },
+  "bordi di Hamming": {
+   "r_fermo": 0.52,
+   "r": 0.748,
+   "spostamento": [
+    0,
+    3.44
+   ],
+   "caso95": 0.313,
+   "caso_massimo": 0.463,
+   "r_da_20m": 0.859,
+   "caso95_da_20m": 0.692,
+   "cima": 7.82,
+   "cima_pubblicata": 1.01,
+   "metri": 710,
+   "cella_m": 0.26,
+   "W": 429,
+   "B_shift": 2,
+   "posizioni": 5366
+  },
+  "punti saturi come stampati": {
+   "r_fermo": 0.842,
+   "r": 0.843,
+   "spostamento": [
+    0,
+    0.26
+   ],
+   "caso95": 0.417,
+   "caso_massimo": 0.711,
+   "r_da_20m": 0.854,
+   "caso95_da_20m": 0.732,
+   "cima": 0.91,
+   "cima_pubblicata": 1.01,
+   "metri": 710,
+   "cella_m": 0.26,
+   "W": 429,
+   "B_shift": 2,
+   "posizioni": 5366
+  },
+  "linee senza ritocchi": {
+   "r_fermo": 0.773,
+   "r": 0.79,
+   "spostamento": [
+    0,
+    -2.38
+   ],
+   "caso95": 0.427,
+   "caso_massimo": 0.661,
+   "r_da_20m": 0.803,
+   "caso95_da_20m": 0.704,
+   "cima": 0.86,
+   "cima_pubblicata": 1.01,
+   "metri": 710,
+   "cella_m": 0.26,
+   "W": 429,
+   "B_shift": 2,
+   "posizioni": 5366
+  }
+ },
+ "30": {
+  "ricetta intera": {
+   "r_fermo": 0.847,
+   "r": 0.849,
+   "spostamento": [
+    0,
+    0.74
+   ],
+   "caso95": 0.245,
+   "caso_massimo": 0.616,
+   "r_da_20m": 0.853,
+   "caso95_da_20m": 0.247,
+   "cima": 1.57,
+   "cima_pubblicata": 1.97,
+   "metri": 759,
+   "cella_m": 0.74,
+   "W": 517,
+   "B_shift": 2,
+   "posizioni": 2068
+  },
+  "spostamento dei pixel (dichiarato)": {
+   "r_fermo": 0.795,
+   "r": 0.82,
+   "spostamento": [
+    0,
+    2.21
+   ],
+   "caso95": 0.249,
+   "caso_massimo": 0.491,
+   "r_da_20m": 0.835,
+   "caso95_da_20m": 0.247,
+   "cima": 2.33,
+   "cima_pubblicata": 1.97,
+   "metri": 759,
+   "cella_m": 0.74,
+   "W": 517,
+   "B_shift": 2,
+   "posizioni": 2068
+  },
+  "filtri B/2 (testo)": {
+   "r_fermo": 0.858,
+   "r": 0.859,
+   "spostamento": [
+    0,
+    0.74
+   ],
+   "caso95": 0.234,
+   "caso_massimo": 0.619,
+   "r_da_20m": 0.856,
+   "caso95_da_20m": 0.236,
+   "cima": 1.75,
+   "cima_pubblicata": 1.97,
+   "metri": 759,
+   "cella_m": 0.74,
+   "W": 2872,
+   "B_shift": 2,
+   "posizioni": 2068
+  },
+  "master e slave a 0,077 B (Fig. 7)": {
+   "r_fermo": 0.27,
+   "r": 0.331,
+   "spostamento": [
+    0,
+    3.68
+   ],
+   "caso95": 0.188,
+   "caso_massimo": 0.418,
+   "r_da_20m": 0.491,
+   "caso95_da_20m": 0.193,
+   "cima": 23.73,
+   "cima_pubblicata": 1.97,
+   "metri": 759,
+   "cella_m": 0.74,
+   "W": 517,
+   "B_shift": 442,
+   "posizioni": 2068
+  },
+  "tutto come dichiarato": {
+   "r_fermo": 0.276,
+   "r": 0.342,
+   "spostamento": [
+    0,
+    3.13
+   ],
+   "caso95": 0.176,
+   "caso_massimo": 0.279,
+   "r_da_20m": 0.486,
+   "caso95_da_20m": 0.222,
+   "cima": 21.9,
+   "cima_pubblicata": 2.05,
+   "metri": 760,
+   "cella_m": 0.63,
+   "W": 2872,
+   "B_shift": 442,
+   "posizioni": 2431
+  },
+  "295 posizioni lontane": {
+   "r_fermo": 0.312,
+   "r": 0.356,
+   "spostamento": [
+    7,
+    -0.79
+   ],
+   "caso95": 0.341,
+   "caso_massimo": 0.367,
+   "r_da_20m": 0.372,
+   "caso95_da_20m": 0.431,
+   "cima": 1.07,
+   "cima_pubblicata": 1.51,
+   "ricetta_intera_stessa_fascia": 0.777,
+   "metri": 38,
+   "cella_m": 0.26,
+   "W": 517,
+   "B_shift": 2,
+   "posizioni": 288
+  },
+  "295 posizioni vicine": {
+   "r_fermo": 0.677,
+   "r": 0.697,
+   "spostamento": [
+    0,
+    5.16
+   ],
+   "caso95": 0.22,
+   "caso_massimo": 0.522,
+   "r_da_20m": 0.7,
+   "caso95_da_20m": 0.212,
+   "cima": 1.52,
+   "cima_pubblicata": 2.16,
+   "metri": 753,
+   "cella_m": 5.16,
+   "W": 517,
+   "B_shift": 2,
+   "posizioni": 295
+  },
+  "bordi a coseno": {
+   "r_fermo": 0.203,
+   "r": 0.204,
+   "spostamento": [
+    2,
+    0.0
+   ],
+   "caso95": 0.171,
+   "caso_massimo": 0.441,
+   "r_da_20m": 0.217,
+   "caso95_da_20m": 0.197,
+   "cima": 61.92,
+   "cima_pubblicata": 1.97,
+   "metri": 759,
+   "cella_m": 0.74,
+   "W": 517,
+   "B_shift": 2,
+   "posizioni": 2068
+  },
+  "bordi di Hamming": {
+   "r_fermo": 0.329,
+   "r": 0.401,
+   "spostamento": [
+    0,
+    5.15
+   ],
+   "caso95": 0.198,
+   "caso_massimo": 0.442,
+   "r_da_20m": 0.838,
+   "caso95_da_20m": 0.247,
+   "cima": 13.93,
+   "cima_pubblicata": 1.97,
+   "metri": 759,
+   "cella_m": 0.74,
+   "W": 517,
+   "B_shift": 2,
+   "posizioni": 2068
+  },
+  "punti saturi come stampati": {
+   "r_fermo": 0.826,
+   "r": 0.828,
+   "spostamento": [
+    0,
+    0.74
+   ],
+   "caso95": 0.248,
+   "caso_massimo": 0.593,
+   "r_da_20m": 0.826,
+   "caso95_da_20m": 0.238,
+   "cima": 1.6,
+   "cima_pubblicata": 1.97,
+   "metri": 759,
+   "cella_m": 0.74,
+   "W": 517,
+   "B_shift": 2,
+   "posizioni": 2068
+  },
+  "linee senza ritocchi": {
+   "r_fermo": 0.833,
+   "r": 0.834,
+   "spostamento": [
+    0,
+    0.74
+   ],
+   "caso95": 0.262,
+   "caso_massimo": 0.613,
+   "r_da_20m": 0.831,
+   "caso95_da_20m": 0.247,
+   "cima": 1.74,
+   "cima_pubblicata": 1.97,
+   "metri": 759,
+   "cella_m": 0.74,
+   "W": 517,
+   "B_shift": 2,
+   "posizioni": 2068
+  }
+ },
+ "31": {
+  "ricetta intera": {
+   "r_fermo": 0.775,
+   "r": 0.776,
+   "spostamento": [
+    1,
+    -0.25
+   ],
+   "caso95": 0.38,
+   "caso_massimo": 0.593,
+   "r_da_20m": 0.775,
+   "caso95_da_20m": 0.373,
+   "cima": 0.77,
+   "cima_pubblicata": 0.85,
+   "metri": 398,
+   "cella_m": 0.25,
+   "W": 320,
+   "B_shift": 2,
+   "posizioni": 3296
+  },
+  "spostamento dei pixel (dichiarato)": {
+   "r_fermo": 0.758,
+   "r": 0.762,
+   "spostamento": [
+    -1,
+    1.0
+   ],
+   "caso95": 0.372,
+   "caso_massimo": 0.575,
+   "r_da_20m": 0.769,
+   "caso95_da_20m": 0.391,
+   "cima": 1.17,
+   "cima_pubblicata": 0.85,
+   "metri": 398,
+   "cella_m": 0.25,
+   "W": 320,
+   "B_shift": 2,
+   "posizioni": 3296
+  },
+  "filtri B/2 (testo)": {
+   "r_fermo": 0.745,
+   "r": 0.747,
+   "spostamento": [
+    0,
+    0.5
+   ],
+   "caso95": 0.372,
+   "caso_massimo": 0.571,
+   "r_da_20m": 0.745,
+   "caso95_da_20m": 0.369,
+   "cima": 0.76,
+   "cima_pubblicata": 0.85,
+   "metri": 398,
+   "cella_m": 0.5,
+   "W": 1648,
+   "B_shift": 2,
+   "posizioni": 1647
+  },
+  "master e slave a 0,077 B (Fig. 7)": {
+   "r_fermo": 0.393,
+   "r": 0.551,
+   "spostamento": [
+    -3,
+    4.25
+   ],
+   "caso95": 0.244,
+   "caso_massimo": 0.469,
+   "r_da_20m": 0.618,
+   "caso95_da_20m": 0.346,
+   "cima": 7.24,
+   "cima_pubblicata": 0.85,
+   "metri": 398,
+   "cella_m": 0.25,
+   "W": 320,
+   "B_shift": 254,
+   "posizioni": 3296
+  },
+  "tutto come dichiarato": {
+   "r_fermo": 0.361,
+   "r": 0.439,
+   "spostamento": [
+    -2,
+    4.13
+   ],
+   "caso95": 0.244,
+   "caso_massimo": 0.366,
+   "r_da_20m": 0.501,
+   "caso95_da_20m": 0.303,
+   "cima": 6.73,
+   "cima_pubblicata": 0.87,
+   "metri": 398,
+   "cella_m": 0.59,
+   "W": 1648,
+   "B_shift": 254,
+   "posizioni": 1395
+  },
+  "295 posizioni lontane": {
+   "r_fermo": 0.232,
+   "r": 0.266,
+   "spostamento": [
+    -2,
+    2.99
+   ],
+   "caso95": 0.339,
+   "caso_massimo": 0.365,
+   "r_da_20m": 0.27,
+   "caso95_da_20m": 0.458,
+   "cima": 0.98,
+   "cima_pubblicata": 1.02,
+   "ricetta_intera_stessa_fascia": 0.809,
+   "metri": 34,
+   "cella_m": 0.25,
+   "W": 320,
+   "B_shift": 2,
+   "posizioni": 275
+  },
+  "295 posizioni vicine": {
+   "r_fermo": 0.593,
+   "r": 0.593,
+   "spostamento": [
+    0,
+    0.0
+   ],
+   "caso95": 0.3,
+   "caso_massimo": 0.451,
+   "r_da_20m": 0.589,
+   "caso95_da_20m": 0.31,
+   "cima": 0.72,
+   "cima_pubblicata": 0.76,
+   "metri": 396,
+   "cella_m": 2.79,
+   "W": 320,
+   "B_shift": 2,
+   "posizioni": 295
+  },
+  "bordi a coseno": {
+   "r_fermo": -0.002,
+   "r": 0.077,
+   "spostamento": [
+    -3,
+    4.25
+   ],
+   "caso95": 0.052,
+   "caso_massimo": 0.068,
+   "r_da_20m": 0.369,
+   "caso95_da_20m": 0.235,
+   "cima": 376.02,
+   "cima_pubblicata": 0.85,
+   "metri": 398,
+   "cella_m": 0.25,
+   "W": 320,
+   "B_shift": 2,
+   "posizioni": 3296
+  },
+  "bordi di Hamming": {
+   "r_fermo": 0.553,
+   "r": 0.726,
+   "spostamento": [
+    -1,
+    2.5
+   ],
+   "caso95": 0.283,
+   "caso_massimo": 0.512,
+   "r_da_20m": 0.759,
+   "caso95_da_20m": 0.375,
+   "cima": 3.1,
+   "cima_pubblicata": 0.85,
+   "metri": 398,
+   "cella_m": 0.25,
+   "W": 320,
+   "B_shift": 2,
+   "posizioni": 3296
+  },
+  "punti saturi come stampati": {
+   "r_fermo": 0.77,
+   "r": 0.772,
+   "spostamento": [
+    1,
+    -0.25
+   ],
+   "caso95": 0.362,
+   "caso_massimo": 0.587,
+   "r_da_20m": 0.771,
+   "caso95_da_20m": 0.357,
+   "cima": 0.77,
+   "cima_pubblicata": 0.85,
+   "metri": 398,
+   "cella_m": 0.25,
+   "W": 320,
+   "B_shift": 2,
+   "posizioni": 3296
+  },
+  "linee senza ritocchi": {
+   "r_fermo": 0.773,
+   "r": 0.776,
+   "spostamento": [
+    1,
+    -0.25
+   ],
+   "caso95": 0.378,
+   "caso_massimo": 0.6,
+   "r_da_20m": 0.775,
+   "caso95_da_20m": 0.373,
+   "cima": 0.77,
+   "cima_pubblicata": 0.85,
+   "metri": 398,
+   "cella_m": 0.25,
+   "W": 320,
+   "B_shift": 2,
+   "posizioni": 3296
+  }
+ },
+ "32": {
+  "ricetta intera": {
+   "r_fermo": 0.878,
+   "r": 0.878,
+   "spostamento": [
+    0,
+    -0.25
+   ],
+   "caso95": 0.469,
+   "caso_massimo": 0.734,
+   "r_da_20m": 0.886,
+   "caso95_da_20m": 0.532,
+   "cima": 0.81,
+   "cima_pubblicata": 1.0,
+   "metri": 550,
+   "cella_m": 0.25,
+   "W": 458,
+   "B_shift": 2,
+   "posizioni": 4408
+  },
+  "spostamento dei pixel (dichiarato)": {
+   "r_fermo": 0.842,
+   "r": 0.844,
+   "spostamento": [
+    1,
+    1.0
+   ],
+   "caso95": 0.481,
+   "caso_massimo": 0.744,
+   "r_da_20m": 0.847,
+   "caso95_da_20m": 0.528,
+   "cima": 1.21,
+   "cima_pubblicata": 1.0,
+   "metri": 550,
+   "cella_m": 0.25,
+   "W": 458,
+   "B_shift": 2,
+   "posizioni": 4408
+  },
+  "filtri B/2 (testo)": {
+   "r_fermo": 0.861,
+   "r": 0.862,
+   "spostamento": [
+    0,
+    0.5
+   ],
+   "caso95": 0.471,
+   "caso_massimo": 0.712,
+   "r_da_20m": 0.87,
+   "caso95_da_20m": 0.545,
+   "cima": 0.8,
+   "cima_pubblicata": 0.99,
+   "metri": 550,
+   "cella_m": 0.5,
+   "W": 2204,
+   "B_shift": 2,
+   "posizioni": 2203
+  },
+  "master e slave a 0,077 B (Fig. 7)": {
+   "r_fermo": 0.415,
+   "r": 0.625,
+   "spostamento": [
+    6,
+    7.0
+   ],
+   "caso95": 0.341,
+   "caso_massimo": 0.589,
+   "r_da_20m": 0.702,
+   "caso95_da_20m": 0.51,
+   "cima": 7.42,
+   "cima_pubblicata": 1.0,
+   "metri": 550,
+   "cella_m": 0.25,
+   "W": 458,
+   "B_shift": 339,
+   "posizioni": 4408
+  },
+  "tutto come dichiarato": {
+   "r_fermo": 0.402,
+   "r": 0.583,
+   "spostamento": [
+    5,
+    6.49
+   ],
+   "caso95": 0.323,
+   "caso_massimo": 0.52,
+   "r_da_20m": 0.662,
+   "caso95_da_20m": 0.469,
+   "cima": 6.84,
+   "cima_pubblicata": 1.01,
+   "metri": 550,
+   "cella_m": 0.59,
+   "W": 2204,
+   "B_shift": 339,
+   "posizioni": 1866
+  },
+  "295 posizioni lontane": {
+   "r_fermo": 0.135,
+   "r": 0.152,
+   "spostamento": [
+    1,
+    2.75
+   ],
+   "caso95": 0.267,
+   "caso_massimo": 0.3,
+   "r_da_20m": 0.185,
+   "caso95_da_20m": 0.467,
+   "cima": 0.97,
+   "cima_pubblicata": 1.01,
+   "ricetta_intera_stessa_fascia": 0.64,
+   "metri": 36,
+   "cella_m": 0.25,
+   "W": 458,
+   "B_shift": 2,
+   "posizioni": 294
+  },
+  "295 posizioni vicine": {
+   "r_fermo": 0.693,
+   "r": 0.693,
+   "spostamento": [
+    0,
+    0.0
+   ],
+   "caso95": 0.391,
+   "caso_massimo": 0.587,
+   "r_da_20m": 0.698,
+   "caso95_da_20m": 0.438,
+   "cima": 0.7,
+   "cima_pubblicata": 1.0,
+   "metri": 545,
+   "cella_m": 3.73,
+   "W": 458,
+   "B_shift": 2,
+   "posizioni": 295
+  },
+  "bordi a coseno": {
+   "r_fermo": 0.008,
+   "r": 0.071,
+   "spostamento": [
+    4,
+    5.0
+   ],
+   "caso95": 0.149,
+   "caso_massimo": 0.398,
+   "r_da_20m": 0.404,
+   "caso95_da_20m": 0.38,
+   "cima": 363.45,
+   "cima_pubblicata": 1.0,
+   "metri": 550,
+   "cella_m": 0.25,
+   "W": 458,
+   "B_shift": 2,
+   "posizioni": 4408
+  },
+  "bordi di Hamming": {
+   "r_fermo": 0.691,
+   "r": 0.845,
+   "spostamento": [
+    2,
+    2.5
+   ],
+   "caso95": 0.368,
+   "caso_massimo": 0.714,
+   "r_da_20m": 0.882,
+   "caso95_da_20m": 0.514,
+   "cima": 2.46,
+   "cima_pubblicata": 1.0,
+   "metri": 550,
+   "cella_m": 0.25,
+   "W": 458,
+   "B_shift": 2,
+   "posizioni": 4408
+  },
+  "punti saturi come stampati": {
+   "r_fermo": 0.814,
+   "r": 0.815,
+   "spostamento": [
+    0,
+    -0.25
+   ],
+   "caso95": 0.467,
+   "caso_massimo": 0.691,
+   "r_da_20m": 0.827,
+   "caso95_da_20m": 0.51,
+   "cima": 0.81,
+   "cima_pubblicata": 1.0,
+   "metri": 550,
+   "cella_m": 0.25,
+   "W": 458,
+   "B_shift": 2,
+   "posizioni": 4408
+  },
+  "linee senza ritocchi": {
+   "r_fermo": 0.773,
+   "r": 0.784,
+   "spostamento": [
+    5,
+    4.25
+   ],
+   "caso95": 0.487,
+   "caso_massimo": 0.768,
+   "r_da_20m": 0.791,
+   "caso95_da_20m": 0.541,
+   "cima": 0.95,
+   "cima_pubblicata": 1.0,
+   "metri": 550,
+   "cella_m": 0.25,
+   "W": 458,
+   "B_shift": 2,
+   "posizioni": 4408
+  }
+ },
+ "33": {
+  "ricetta intera": {
+   "r_fermo": 0.738,
+   "r": 0.738,
+   "spostamento": [
+    0,
+    0.36
+   ],
+   "caso95": 0.131,
+   "caso_massimo": 0.262,
+   "r_da_20m": 0.741,
+   "caso95_da_20m": 0.135,
+   "cima": 0.94,
+   "cima_pubblicata": 0.95,
+   "metri": 477,
+   "cella_m": 0.36,
+   "W": 406,
+   "B_shift": 2,
+   "posizioni": 2641
+  },
+  "spostamento dei pixel (dichiarato)": {
+   "r_fermo": 0.711,
+   "r": 0.713,
+   "spostamento": [
+    0,
+    0.36
+   ],
+   "caso95": 0.137,
+   "caso_massimo": 0.268,
+   "r_da_20m": 0.727,
+   "caso95_da_20m": 0.143,
+   "cima": 1.32,
+   "cima_pubblicata": 0.95,
+   "metri": 477,
+   "cella_m": 0.36,
+   "W": 406,
+   "B_shift": 2,
+   "posizioni": 2641
+  },
+  "filtri B/2 (testo)": {
+   "r_fermo": 0.722,
+   "r": 0.722,
+   "spostamento": [
+    0,
+    0.0
+   ],
+   "caso95": 0.131,
+   "caso_massimo": 0.25,
+   "r_da_20m": 0.725,
+   "caso95_da_20m": 0.134,
+   "cima": 0.94,
+   "cima_pubblicata": 0.95,
+   "metri": 477,
+   "cella_m": 0.5,
+   "W": 1914,
+   "B_shift": 2,
+   "posizioni": 1913
+  },
+  "master e slave a 0,077 B (Fig. 7)": {
+   "r_fermo": 0.079,
+   "r": 0.175,
+   "spostamento": [
+    0,
+    4.34
+   ],
+   "caso95": 0.177,
+   "caso_massimo": 0.253,
+   "r_da_20m": 0.365,
+   "caso95_da_20m": 0.217,
+   "cima": 9.82,
+   "cima_pubblicata": 0.95,
+   "metri": 477,
+   "cella_m": 0.36,
+   "W": 406,
+   "B_shift": 295,
+   "posizioni": 2641
+  },
+  "tutto come dichiarato": {
+   "r_fermo": 0.067,
+   "r": 0.138,
+   "spostamento": [
+    -1,
+    5.31
+   ],
+   "caso95": 0.176,
+   "caso_massimo": 0.218,
+   "r_da_20m": 0.302,
+   "caso95_da_20m": 0.188,
+   "cima": 9.17,
+   "cima_pubblicata": 0.94,
+   "metri": 477,
+   "cella_m": 0.59,
+   "W": 1914,
+   "B_shift": 295,
+   "posizioni": 1620
+  },
+  "295 posizioni lontane": {
+   "r_fermo": -0.067,
+   "r": 0.115,
+   "spostamento": [
+    7,
+    -11.47
+   ],
+   "caso95": 0.305,
+   "caso_massimo": 0.324,
+   "r_da_20m": 0.325,
+   "caso95_da_20m": 0.49,
+   "cima": 0.96,
+   "cima_pubblicata": 0.85,
+   "ricetta_intera_stessa_fascia": 0.602,
+   "metri": 36,
+   "cella_m": 0.25,
+   "W": 406,
+   "B_shift": 2,
+   "posizioni": 295
+  },
+  "295 posizioni vicine": {
+   "r_fermo": 0.575,
+   "r": 0.582,
+   "spostamento": [
+    0,
+    3.24
+   ],
+   "caso95": 0.122,
+   "caso_massimo": 0.212,
+   "r_da_20m": 0.585,
+   "caso95_da_20m": 0.128,
+   "cima": 0.98,
+   "cima_pubblicata": 0.95,
+   "metri": 473,
+   "cella_m": 3.24,
+   "W": 406,
+   "B_shift": 2,
+   "posizioni": 295
+  },
+  "bordi a coseno": {
+   "r_fermo": -0.013,
+   "r": 0.004,
+   "spostamento": [
+    -2,
+    14.84
+   ],
+   "caso95": 0.142,
+   "caso_massimo": 0.189,
+   "r_da_20m": 0.036,
+   "caso95_da_20m": 0.182,
+   "cima": 59.68,
+   "cima_pubblicata": 0.95,
+   "metri": 477,
+   "cella_m": 0.36,
+   "W": 406,
+   "B_shift": 2,
+   "posizioni": 2641
+  },
+  "bordi di Hamming": {
+   "r_fermo": 0.332,
+   "r": 0.602,
+   "spostamento": [
+    0,
+    2.9
+   ],
+   "caso95": 0.124,
+   "caso_massimo": 0.23,
+   "r_da_20m": 0.73,
+   "caso95_da_20m": 0.134,
+   "cima": 4.26,
+   "cima_pubblicata": 0.95,
+   "metri": 477,
+   "cella_m": 0.36,
+   "W": 406,
+   "B_shift": 2,
+   "posizioni": 2641
+  },
+  "punti saturi come stampati": {
+   "r_fermo": 0.696,
+   "r": 0.696,
+   "spostamento": [
+    0,
+    0.36
+   ],
+   "caso95": 0.133,
+   "caso_massimo": 0.249,
+   "r_da_20m": 0.699,
+   "caso95_da_20m": 0.141,
+   "cima": 0.94,
+   "cima_pubblicata": 0.95,
+   "metri": 477,
+   "cella_m": 0.36,
+   "W": 406,
+   "B_shift": 2,
+   "posizioni": 2641
+  },
+  "linee senza ritocchi": {
+   "r_fermo": 0.71,
+   "r": 0.715,
+   "spostamento": [
+    1,
+    0.0
+   ],
+   "caso95": 0.128,
+   "caso_massimo": 0.262,
+   "r_da_20m": 0.72,
+   "caso95_da_20m": 0.132,
+   "cima": 0.92,
+   "cima_pubblicata": 0.95,
+   "metri": 477,
+   "cella_m": 0.36,
+   "W": 406,
+   "B_shift": 2,
+   "posizioni": 2641
+  }
+ },
+ "34": {
+  "ricetta intera": {
+   "r_fermo": 0.76,
+   "r": 0.762,
+   "spostamento": [
+    0,
+    0.69
+   ],
+   "caso95": 0.282,
+   "caso_massimo": 0.431,
+   "r_da_20m": 0.759,
+   "caso95_da_20m": 0.286,
+   "cima": 0.54,
+   "cima_pubblicata": 0.45,
+   "metri": 538,
+   "cella_m": 0.35,
+   "W": 458,
+   "B_shift": 2,
+   "posizioni": 3109
+  },
+  "spostamento dei pixel (dichiarato)": {
+   "r_fermo": 0.728,
+   "r": 0.733,
+   "spostamento": [
+    0,
+    0.69
+   ],
+   "caso95": 0.275,
+   "caso_massimo": 0.411,
+   "r_da_20m": 0.731,
+   "caso95_da_20m": 0.284,
+   "cima": 0.9,
+   "cima_pubblicata": 0.45,
+   "metri": 538,
+   "cella_m": 0.35,
+   "W": 458,
+   "B_shift": 2,
+   "posizioni": 3109
+  },
+  "filtri B/2 (testo)": {
+   "r_fermo": 0.761,
+   "r": 0.764,
+   "spostamento": [
+    0,
+    0.5
+   ],
+   "caso95": 0.281,
+   "caso_massimo": 0.43,
+   "r_da_20m": 0.759,
+   "caso95_da_20m": 0.286,
+   "cima": 0.52,
+   "cima_pubblicata": 0.44,
+   "metri": 538,
+   "cella_m": 0.5,
+   "W": 2159,
+   "B_shift": 2,
+   "posizioni": 2158
+  },
+  "master e slave a 0,077 B (Fig. 7)": {
+   "r_fermo": 0.218,
+   "r": 0.421,
+   "spostamento": [
+    -1,
+    4.16
+   ],
+   "caso95": 0.17,
+   "caso_massimo": 0.24,
+   "r_da_20m": 0.488,
+   "caso95_da_20m": 0.251,
+   "cima": 6.22,
+   "cima_pubblicata": 0.45,
+   "metri": 538,
+   "cella_m": 0.35,
+   "W": 458,
+   "B_shift": 332,
+   "posizioni": 3109
+  },
+  "tutto come dichiarato": {
+   "r_fermo": 0.21,
+   "r": 0.376,
+   "spostamento": [
+    -2,
+    4.72
+   ],
+   "caso95": 0.163,
+   "caso_massimo": 0.23,
+   "r_da_20m": 0.406,
+   "caso95_da_20m": 0.225,
+   "cima": 5.5,
+   "cima_pubblicata": 0.44,
+   "metri": 538,
+   "cella_m": 0.59,
+   "W": 2159,
+   "B_shift": 332,
+   "posizioni": 1828
+  },
+  "295 posizioni lontane": {
+   "r_fermo": -0.002,
+   "r": 0.114,
+   "spostamento": [
+    3,
+    -13.98
+   ],
+   "caso95": 0.249,
+   "caso_massimo": 0.283,
+   "r_da_20m": 0.275,
+   "caso95_da_20m": 0.459,
+   "cima": 0.89,
+   "cima_pubblicata": 0.82,
+   "ricetta_intera_stessa_fascia": 0.704,
+   "metri": 36,
+   "cella_m": 0.25,
+   "W": 458,
+   "B_shift": 2,
+   "posizioni": 288
+  },
+  "295 posizioni vicine": {
+   "r_fermo": 0.537,
+   "r": 0.537,
+   "spostamento": [
+    0,
+    0.0
+   ],
+   "caso95": 0.218,
+   "caso_massimo": 0.312,
+   "r_da_20m": 0.528,
+   "caso95_da_20m": 0.22,
+   "cima": 0.61,
+   "cima_pubblicata": 0.53,
+   "metri": 534,
+   "cella_m": 3.66,
+   "W": 458,
+   "B_shift": 2,
+   "posizioni": 295
+  },
+  "bordi a coseno": {
+   "r_fermo": -0.015,
+   "r": 0.103,
+   "spostamento": [
+    -2,
+    14.92
+   ],
+   "caso95": 0.12,
+   "caso_massimo": 0.16,
+   "r_da_20m": 0.034,
+   "caso95_da_20m": 0.157,
+   "cima": 52.02,
+   "cima_pubblicata": 0.45,
+   "metri": 538,
+   "cella_m": 0.35,
+   "W": 458,
+   "B_shift": 2,
+   "posizioni": 3109
+  },
+  "bordi di Hamming": {
+   "r_fermo": 0.528,
+   "r": 0.721,
+   "spostamento": [
+    -1,
+    2.78
+   ],
+   "caso95": 0.207,
+   "caso_massimo": 0.355,
+   "r_da_20m": 0.765,
+   "caso95_da_20m": 0.285,
+   "cima": 2.87,
+   "cima_pubblicata": 0.45,
+   "metri": 538,
+   "cella_m": 0.35,
+   "W": 458,
+   "B_shift": 2,
+   "posizioni": 3109
+  },
+  "punti saturi come stampati": {
+   "r_fermo": 0.741,
+   "r": 0.743,
+   "spostamento": [
+    0,
+    0.69
+   ],
+   "caso95": 0.297,
+   "caso_massimo": 0.45,
+   "r_da_20m": 0.739,
+   "caso95_da_20m": 0.296,
+   "cima": 0.54,
+   "cima_pubblicata": 0.45,
+   "metri": 538,
+   "cella_m": 0.35,
+   "W": 458,
+   "B_shift": 2,
+   "posizioni": 3109
+  },
+  "linee senza ritocchi": {
+   "r_fermo": 0.748,
+   "r": 0.756,
+   "spostamento": [
+    0,
+    1.04
+   ],
+   "caso95": 0.282,
+   "caso_massimo": 0.437,
+   "r_da_20m": 0.752,
+   "caso95_da_20m": 0.286,
+   "cima": 0.55,
+   "cima_pubblicata": 0.45,
+   "metri": 538,
+   "cella_m": 0.35,
+   "W": 458,
+   "B_shift": 2,
+   "posizioni": 3109
+  }
+ },
+ "35": {
+  "ricetta intera": {
+   "r_fermo": 0.768,
+   "r": 0.768,
+   "spostamento": [
+    0,
+    0.0
+   ],
+   "caso95": 0.213,
+   "caso_massimo": 0.395,
+   "r_da_20m": 0.774,
+   "caso95_da_20m": 0.247,
+   "cima": 0.97,
+   "cima_pubblicata": 1.0,
+   "metri": 518,
+   "cella_m": 0.25,
+   "W": 403,
+   "B_shift": 2,
+   "posizioni": 4156
+  },
+  "spostamento dei pixel (dichiarato)": {
+   "r_fermo": 0.739,
+   "r": 0.739,
+   "spostamento": [
+    0,
+    -0.25
+   ],
+   "caso95": 0.226,
+   "caso_massimo": 0.411,
+   "r_da_20m": 0.751,
+   "caso95_da_20m": 0.262,
+   "cima": 1.38,
+   "cima_pubblicata": 1.0,
+   "metri": 518,
+   "cella_m": 0.25,
+   "W": 403,
+   "B_shift": 2,
+   "posizioni": 4156
+  },
+  "filtri B/2 (testo)": {
+   "r_fermo": 0.731,
+   "r": 0.731,
+   "spostamento": [
+    0,
+    0.0
+   ],
+   "caso95": 0.219,
+   "caso_massimo": 0.38,
+   "r_da_20m": 0.739,
+   "caso95_da_20m": 0.245,
+   "cima": 0.96,
+   "cima_pubblicata": 1.0,
+   "metri": 518,
+   "cella_m": 0.5,
+   "W": 2078,
+   "B_shift": 2,
+   "posizioni": 2077
+  },
+  "master e slave a 0,077 B (Fig. 7)": {
+   "r_fermo": 0.34,
+   "r": 0.465,
+   "spostamento": [
+    0,
+    3.0
+   ],
+   "caso95": 0.284,
+   "caso_massimo": 0.339,
+   "r_da_20m": 0.648,
+   "caso95_da_20m": 0.21,
+   "cima": 6.84,
+   "cima_pubblicata": 1.0,
+   "metri": 518,
+   "cella_m": 0.25,
+   "W": 403,
+   "B_shift": 320,
+   "posizioni": 4156
+  },
+  "tutto come dichiarato": {
+   "r_fermo": 0.278,
+   "r": 0.417,
+   "spostamento": [
+    0,
+    3.54
+   ],
+   "caso95": 0.268,
+   "caso_massimo": 0.368,
+   "r_da_20m": 0.555,
+   "caso95_da_20m": 0.205,
+   "cima": 7.35,
+   "cima_pubblicata": 1.0,
+   "metri": 518,
+   "cella_m": 0.59,
+   "W": 2078,
+   "B_shift": 320,
+   "posizioni": 1759
+  },
+  "295 posizioni lontane": {
+   "r_fermo": 0.022,
+   "r": 0.078,
+   "spostamento": [
+    6,
+    14.94
+   ],
+   "caso95": 0.131,
+   "caso_massimo": 0.137,
+   "r_da_20m": 0.323,
+   "caso95_da_20m": 0.344,
+   "cima": 0.84,
+   "cima_pubblicata": 1.0,
+   "ricetta_intera_stessa_fascia": 0.359,
+   "metri": 34,
+   "cella_m": 0.25,
+   "W": 403,
+   "B_shift": 2,
+   "posizioni": 278
+  },
+  "295 posizioni vicine": {
+   "r_fermo": 0.536,
+   "r": 0.536,
+   "spostamento": [
+    0,
+    0.0
+   ],
+   "caso95": 0.171,
+   "caso_massimo": 0.293,
+   "r_da_20m": 0.543,
+   "caso95_da_20m": 0.192,
+   "cima": 0.86,
+   "cima_pubblicata": 1.0,
+   "metri": 514,
+   "cella_m": 3.52,
+   "W": 403,
+   "B_shift": 2,
+   "posizioni": 295
+  },
+  "bordi a coseno": {
+   "r_fermo": 0.01,
+   "r": 0.065,
+   "spostamento": [
+    1,
+    4.5
+   ],
+   "caso95": 0.242,
+   "caso_massimo": 0.281,
+   "r_da_20m": 0.212,
+   "caso95_da_20m": 0.317,
+   "cima": 445.72,
+   "cima_pubblicata": 1.0,
+   "metri": 518,
+   "cella_m": 0.25,
+   "W": 403,
+   "B_shift": 2,
+   "posizioni": 4156
+  },
+  "bordi di Hamming": {
+   "r_fermo": 0.582,
+   "r": 0.7,
+   "spostamento": [
+    0,
+    1.75
+   ],
+   "caso95": 0.185,
+   "caso_massimo": 0.374,
+   "r_da_20m": 0.77,
+   "caso95_da_20m": 0.244,
+   "cima": 4.31,
+   "cima_pubblicata": 1.0,
+   "metri": 518,
+   "cella_m": 0.25,
+   "W": 403,
+   "B_shift": 2,
+   "posizioni": 4156
+  },
+  "punti saturi come stampati": {
+   "r_fermo": 0.732,
+   "r": 0.732,
+   "spostamento": [
+    0,
+    0.0
+   ],
+   "caso95": 0.211,
+   "caso_massimo": 0.397,
+   "r_da_20m": 0.739,
+   "caso95_da_20m": 0.248,
+   "cima": 0.98,
+   "cima_pubblicata": 1.0,
+   "metri": 518,
+   "cella_m": 0.25,
+   "W": 403,
+   "B_shift": 2,
+   "posizioni": 4156
+  },
+  "linee senza ritocchi": {
+   "r_fermo": 0.756,
+   "r": 0.756,
+   "spostamento": [
+    0,
+    0.25
+   ],
+   "caso95": 0.209,
+   "caso_massimo": 0.39,
+   "r_da_20m": 0.762,
+   "caso95_da_20m": 0.243,
+   "cima": 0.98,
+   "cima_pubblicata": 1.0,
+   "metri": 518,
+   "cella_m": 0.25,
+   "W": 403,
+   "B_shift": 2,
+   "posizioni": 4156
+  }
+ },
+ "36": {
+  "ricetta intera": {
+   "r_fermo": 0.864,
+   "r": 0.864,
+   "spostamento": [
+    0,
+    0.25
+   ],
+   "caso95": 0.244,
+   "caso_massimo": 0.433,
+   "r_da_20m": 0.866,
+   "caso95_da_20m": 0.251,
+   "cima": 0.99,
+   "cima_pubblicata": 1.02,
+   "metri": 401,
+   "cella_m": 0.25,
+   "W": 347,
+   "B_shift": 2,
+   "posizioni": 3340
+  },
+  "spostamento dei pixel (dichiarato)": {
+   "r_fermo": 0.826,
+   "r": 0.826,
+   "spostamento": [
+    0,
+    0.0
+   ],
+   "caso95": 0.265,
+   "caso_massimo": 0.438,
+   "r_da_20m": 0.831,
+   "caso95_da_20m": 0.261,
+   "cima": 1.2,
+   "cima_pubblicata": 1.02,
+   "metri": 401,
+   "cella_m": 0.25,
+   "W": 347,
+   "B_shift": 2,
+   "posizioni": 3340
+  },
+  "filtri B/2 (testo)": {
+   "r_fermo": 0.845,
+   "r": 0.845,
+   "spostamento": [
+    0,
+    0.0
+   ],
+   "caso95": 0.24,
+   "caso_massimo": 0.428,
+   "r_da_20m": 0.849,
+   "caso95_da_20m": 0.249,
+   "cima": 1.0,
+   "cima_pubblicata": 1.02,
+   "metri": 401,
+   "cella_m": 0.5,
+   "W": 1670,
+   "B_shift": 2,
+   "posizioni": 1669
+  },
+  "master e slave a 0,077 B (Fig. 7)": {
+   "r_fermo": 0.275,
+   "r": 0.456,
+   "spostamento": [
+    0,
+    6.0
+   ],
+   "caso95": 0.19,
+   "caso_massimo": 0.342,
+   "r_da_20m": 0.647,
+   "caso95_da_20m": 0.238,
+   "cima": 7.84,
+   "cima_pubblicata": 1.02,
+   "metri": 401,
+   "cella_m": 0.25,
+   "W": 347,
+   "B_shift": 257,
+   "posizioni": 3340
+  },
+  "tutto come dichiarato": {
+   "r_fermo": 0.212,
+   "r": 0.381,
+   "spostamento": [
+    0,
+    4.72
+   ],
+   "caso95": 0.172,
+   "caso_massimo": 0.286,
+   "r_da_20m": 0.567,
+   "caso95_da_20m": 0.206,
+   "cima": 8.57,
+   "cima_pubblicata": 1.0,
+   "metri": 401,
+   "cella_m": 0.59,
+   "W": 1670,
+   "B_shift": 257,
+   "posizioni": 1414
+  },
+  "295 posizioni lontane": {
+   "r_fermo": -0.058,
+   "r": 0.122,
+   "spostamento": [
+    -7,
+    12.72
+   ],
+   "caso95": 0.14,
+   "caso_massimo": 0.169,
+   "r_da_20m": 0.405,
+   "caso95_da_20m": 0.507,
+   "cima": 0.97,
+   "cima_pubblicata": 1.08,
+   "ricetta_intera_stessa_fascia": 0.119,
+   "metri": 34,
+   "cella_m": 0.25,
+   "W": 347,
+   "B_shift": 2,
+   "posizioni": 279
+  },
+  "295 posizioni vicine": {
+   "r_fermo": 0.636,
+   "r": 0.636,
+   "spostamento": [
+    0,
+    0.0
+   ],
+   "caso95": 0.183,
+   "caso_massimo": 0.331,
+   "r_da_20m": 0.641,
+   "caso95_da_20m": 0.191,
+   "cima": 0.93,
+   "cima_pubblicata": 1.07,
+   "metri": 399,
+   "cella_m": 2.83,
+   "W": 347,
+   "B_shift": 2,
+   "posizioni": 295
+  },
+  "bordi a coseno": {
+   "r_fermo": 0.009,
+   "r": 0.036,
+   "spostamento": [
+    1,
+    3.5
+   ],
+   "caso95": 0.129,
+   "caso_massimo": 0.203,
+   "r_da_20m": 0.227,
+   "caso95_da_20m": 0.212,
+   "cima": 485.91,
+   "cima_pubblicata": 1.02,
+   "metri": 401,
+   "cella_m": 0.25,
+   "W": 347,
+   "B_shift": 2,
+   "posizioni": 3340
+  },
+  "bordi di Hamming": {
+   "r_fermo": 0.522,
+   "r": 0.769,
+   "spostamento": [
+    0,
+    2.0
+   ],
+   "caso95": 0.164,
+   "caso_massimo": 0.417,
+   "r_da_20m": 0.86,
+   "caso95_da_20m": 0.251,
+   "cima": 3.37,
+   "cima_pubblicata": 1.02,
+   "metri": 401,
+   "cella_m": 0.25,
+   "W": 347,
+   "B_shift": 2,
+   "posizioni": 3340
+  },
+  "punti saturi come stampati": {
+   "r_fermo": 0.805,
+   "r": 0.805,
+   "spostamento": [
+    0,
+    0.0
+   ],
+   "caso95": 0.258,
+   "caso_massimo": 0.438,
+   "r_da_20m": 0.808,
+   "caso95_da_20m": 0.267,
+   "cima": 0.99,
+   "cima_pubblicata": 1.02,
+   "metri": 401,
+   "cella_m": 0.25,
+   "W": 347,
+   "B_shift": 2,
+   "posizioni": 3340
+  },
+  "linee senza ritocchi": {
+   "r_fermo": 0.601,
+   "r": 0.671,
+   "spostamento": [
+    4,
+    -0.5
+   ],
+   "caso95": 0.245,
+   "caso_massimo": 0.494,
+   "r_da_20m": 0.679,
+   "caso95_da_20m": 0.256,
+   "cima": 0.96,
+   "cima_pubblicata": 1.02,
+   "metri": 401,
+   "cella_m": 0.25,
+   "W": 347,
+   "B_shift": 2,
+   "posizioni": 3340
+  }
+ },
+ "38": {
+  "ricetta intera": {
+   "r_fermo": 0.913,
+   "r": 0.913,
+   "spostamento": [
+    0,
+    -0.37
+   ],
+   "caso95": 0.43,
+   "caso_massimo": 0.682,
+   "r_da_20m": 0.916,
+   "caso95_da_20m": 0.485,
+   "cima": 2.75,
+   "cima_pubblicata": 2.13,
+   "metri": 308,
+   "cella_m": 0.37,
+   "W": 219,
+   "B_shift": 2,
+   "posizioni": 1654
+  },
+  "spostamento dei pixel (dichiarato)": {
+   "r_fermo": 0.907,
+   "r": 0.908,
+   "spostamento": [
+    0,
+    -0.75
+   ],
+   "caso95": 0.438,
+   "caso_massimo": 0.676,
+   "r_da_20m": 0.919,
+   "caso95_da_20m": 0.485,
+   "cima": 2.82,
+   "cima_pubblicata": 2.13,
+   "metri": 308,
+   "cella_m": 0.37,
+   "W": 219,
+   "B_shift": 2,
+   "posizioni": 1654
+  },
+  "filtri B/2 (testo)": {
+   "r_fermo": 0.898,
+   "r": 0.898,
+   "spostamento": [
+    0,
+    -0.42
+   ],
+   "caso95": 0.434,
+   "caso_massimo": 0.679,
+   "r_da_20m": 0.911,
+   "caso95_da_20m": 0.484,
+   "cima": 2.76,
+   "cima_pubblicata": 2.14,
+   "metri": 307,
+   "cella_m": 0.42,
+   "W": 1476,
+   "B_shift": 2,
+   "posizioni": 1476
+  },
+  "master e slave a 0,077 B (Fig. 7)": {
+   "r_fermo": 0.302,
+   "r": 0.482,
+   "spostamento": [
+    1,
+    4.85
+   ],
+   "caso95": 0.172,
+   "caso_massimo": 0.425,
+   "r_da_20m": 0.705,
+   "caso95_da_20m": 0.396,
+   "cima": 20.92,
+   "cima_pubblicata": 2.13,
+   "metri": 308,
+   "cella_m": 0.37,
+   "W": 219,
+   "B_shift": 227,
+   "posizioni": 1654
+  },
+  "tutto come dichiarato": {
+   "r_fermo": 0.191,
+   "r": 0.335,
+   "spostamento": [
+    -5,
+    -14.29
+   ],
+   "caso95": 0.243,
+   "caso_massimo": 0.327,
+   "r_da_20m": 0.466,
+   "caso95_da_20m": 0.323,
+   "cima": 16.66,
+   "cima_pubblicata": 2.14,
+   "metri": 308,
+   "cella_m": 0.49,
+   "W": 1476,
+   "B_shift": 227,
+   "posizioni": 1251
+  },
+  "295 posizioni lontane": {
+   "r_fermo": 0.513,
+   "r": 0.513,
+   "spostamento": [
+    0,
+    0.0
+   ],
+   "caso95": 0.425,
+   "caso_massimo": 0.449,
+   "r_da_20m": 0.38,
+   "caso95_da_20m": 0.481,
+   "cima": 0.99,
+   "cima_pubblicata": 1.12,
+   "ricetta_intera_stessa_fascia": 0.714,
+   "metri": 28,
+   "cella_m": 0.21,
+   "W": 219,
+   "B_shift": 2,
+   "posizioni": 269
+  },
+  "295 posizioni vicine": {
+   "r_fermo": 0.865,
+   "r": 0.865,
+   "spostamento": [
+    0,
+    0.0
+   ],
+   "caso95": 0.38,
+   "caso_massimo": 0.62,
+   "r_da_20m": 0.883,
+   "caso95_da_20m": 0.438,
+   "cima": 2.61,
+   "cima_pubblicata": 2.15,
+   "metri": 305,
+   "cella_m": 2.09,
+   "W": 219,
+   "B_shift": 2,
+   "posizioni": 295
+  },
+  "bordi a coseno": {
+   "r_fermo": 0.055,
+   "r": 0.086,
+   "spostamento": [
+    0,
+    -14.91
+   ],
+   "caso95": 0.098,
+   "caso_massimo": 0.196,
+   "r_da_20m": 0.224,
+   "caso95_da_20m": 0.185,
+   "cima": 92.45,
+   "cima_pubblicata": 2.13,
+   "metri": 308,
+   "cella_m": 0.37,
+   "W": 219,
+   "B_shift": 2,
+   "posizioni": 1654
+  },
+  "bordi di Hamming": {
+   "r_fermo": 0.321,
+   "r": 0.624,
+   "spostamento": [
+    1,
+    3.73
+   ],
+   "caso95": 0.2,
+   "caso_massimo": 0.515,
+   "r_da_20m": 0.915,
+   "caso95_da_20m": 0.489,
+   "cima": 16.43,
+   "cima_pubblicata": 2.13,
+   "metri": 308,
+   "cella_m": 0.37,
+   "W": 219,
+   "B_shift": 2,
+   "posizioni": 1654
+  },
+  "punti saturi come stampati": {
+   "r_fermo": 0.888,
+   "r": 0.888,
+   "spostamento": [
+    0,
+    -0.37
+   ],
+   "caso95": 0.402,
+   "caso_massimo": 0.586,
+   "r_da_20m": 0.89,
+   "caso95_da_20m": 0.438,
+   "cima": 2.01,
+   "cima_pubblicata": 2.13,
+   "metri": 308,
+   "cella_m": 0.37,
+   "W": 219,
+   "B_shift": 2,
+   "posizioni": 1654
+  },
+  "linee senza ritocchi": {
+   "r_fermo": 0.913,
+   "r": 0.913,
+   "spostamento": [
+    0,
+    -0.37
+   ],
+   "caso95": 0.43,
+   "caso_massimo": 0.682,
+   "r_da_20m": 0.916,
+   "caso95_da_20m": 0.485,
+   "cima": 2.75,
+   "cima_pubblicata": 2.13,
+   "metri": 308,
+   "cella_m": 0.37,
+   "W": 219,
+   "B_shift": 2,
+   "posizioni": 1654
+  }
+ },
+ "24": {
+  "ricetta intera": {
+   "r_fermo": 0.772,
+   "r": 0.772,
+   "spostamento": [
+    0,
+    0.0
+   ],
+   "caso95": 0.3,
+   "caso_massimo": 0.403,
+   "r_da_20m": 0.763,
+   "caso95_da_20m": 0.302,
+   "cima": 1.31,
+   "cima_pubblicata": 1.58,
+   "metri": 298,
+   "cella_m": 0.26,
+   "W": 242,
+   "B_shift": 2,
+   "posizioni": 3020
+  },
+  "spostamento dei pixel (dichiarato)": {
+   "r_fermo": 0.731,
+   "r": 0.736,
+   "spostamento": [
+    0,
+    -1.79
+   ],
+   "caso95": 0.317,
+   "caso_massimo": 0.405,
+   "r_da_20m": 0.74,
+   "caso95_da_20m": 0.314,
+   "cima": 1.48,
+   "cima_pubblicata": 1.58,
+   "metri": 298,
+   "cella_m": 0.26,
+   "W": 242,
+   "B_shift": 2,
+   "posizioni": 3020
+  },
+  "filtri B/2 (testo)": {
+   "r_fermo": 0.736,
+   "r": 0.737,
+   "spostamento": [
+    0,
+    -0.51
+   ],
+   "caso95": 0.297,
+   "caso_massimo": 0.372,
+   "r_da_20m": 0.73,
+   "caso95_da_20m": 0.29,
+   "cima": 1.35,
+   "cima_pubblicata": 1.58,
+   "metri": 297,
+   "cella_m": 0.51,
+   "W": 1510,
+   "B_shift": 2,
+   "posizioni": 1509
+  },
+  "master e slave a 0,077 B (Fig. 7)": {
+   "r_fermo": 0.196,
+   "r": 0.324,
+   "spostamento": [
+    0,
+    4.09
+   ],
+   "caso95": 0.082,
+   "caso_massimo": 0.16,
+   "r_da_20m": 0.513,
+   "caso95_da_20m": 0.148,
+   "cima": 13.08,
+   "cima_pubblicata": 1.58,
+   "metri": 298,
+   "cella_m": 0.26,
+   "W": 242,
+   "B_shift": 233,
+   "posizioni": 3020
+  },
+  "tutto come dichiarato": {
+   "r_fermo": 0.052,
+   "r": 0.082,
+   "spostamento": [
+    -9,
+    4.22
+   ],
+   "caso95": 0.087,
+   "caso_massimo": 0.17,
+   "r_da_20m": 0.226,
+   "caso95_da_20m": 0.133,
+   "cima": 12.1,
+   "cima_pubblicata": 1.59,
+   "metri": 297,
+   "cella_m": 0.6,
+   "W": 1510,
+   "B_shift": 233,
+   "posizioni": 1278
+  },
+  "295 posizioni lontane": {
+   "r_fermo": 0.127,
+   "r": 0.165,
+   "spostamento": [
+    7,
+    6.12
+   ],
+   "caso95": 0.303,
+   "caso_massimo": 0.355,
+   "r_da_20m": 0.271,
+   "caso95_da_20m": 0.46,
+   "cima": 0.95,
+   "cima_pubblicata": 1.23,
+   "ricetta_intera_stessa_fascia": 0.461,
+   "metri": 35,
+   "cella_m": 0.25,
+   "W": 242,
+   "B_shift": 2,
+   "posizioni": 275
+  },
+  "295 posizioni vicine": {
+   "r_fermo": 0.559,
+   "r": 0.559,
+   "spostamento": [
+    0,
+    0.0
+   ],
+   "caso95": 0.224,
+   "caso_massimo": 0.3,
+   "r_da_20m": 0.556,
+   "caso95_da_20m": 0.235,
+   "cima": 1.34,
+   "cima_pubblicata": 1.57,
+   "metri": 295,
+   "cella_m": 2.61,
+   "W": 242,
+   "B_shift": 2,
+   "posizioni": 295
+  },
+  "bordi a coseno": {
+   "r_fermo": 0.046,
+   "r": 0.057,
+   "spostamento": [
+    8,
+    -8.17
+   ],
+   "caso95": 0.053,
+   "caso_massimo": 0.064,
+   "r_da_20m": 0.212,
+   "caso95_da_20m": 0.087,
+   "cima": 640.24,
+   "cima_pubblicata": 1.58,
+   "metri": 298,
+   "cella_m": 0.26,
+   "W": 242,
+   "B_shift": 2,
+   "posizioni": 3020
+  },
+  "bordi di Hamming": {
+   "r_fermo": 0.188,
+   "r": 0.379,
+   "spostamento": [
+    0,
+    3.83
+   ],
+   "caso95": 0.097,
+   "caso_massimo": 0.149,
+   "r_da_20m": 0.763,
+   "caso95_da_20m": 0.3,
+   "cima": 9.71,
+   "cima_pubblicata": 1.58,
+   "metri": 298,
+   "cella_m": 0.26,
+   "W": 242,
+   "B_shift": 2,
+   "posizioni": 3020
+  },
+  "punti saturi come stampati": {
+   "r_fermo": 0.769,
+   "r": 0.769,
+   "spostamento": [
+    0,
+    0.0
+   ],
+   "caso95": 0.311,
+   "caso_massimo": 0.405,
+   "r_da_20m": 0.758,
+   "caso95_da_20m": 0.308,
+   "cima": 1.31,
+   "cima_pubblicata": 1.58,
+   "metri": 298,
+   "cella_m": 0.26,
+   "W": 242,
+   "B_shift": 2,
+   "posizioni": 3020
+  },
+  "linee senza ritocchi": {
+   "r_fermo": 0.771,
+   "r": 0.771,
+   "spostamento": [
+    0,
+    -0.51
+   ],
+   "caso95": 0.303,
+   "caso_massimo": 0.412,
+   "r_da_20m": 0.761,
+   "caso95_da_20m": 0.301,
+   "cima": 1.32,
+   "cima_pubblicata": 1.58,
+   "metri": 298,
+   "cella_m": 0.26,
+   "W": 242,
+   "B_shift": 2,
+   "posizioni": 3020
+  }
+ },
+ "37": {
+  "ricetta intera": {
+   "r_fermo": 0.802,
+   "r": 0.802,
+   "spostamento": [
+    0,
+    -0.26
+   ],
+   "caso95": 0.297,
+   "caso_massimo": 0.446,
+   "r_da_20m": 0.805,
+   "caso95_da_20m": 0.299,
+   "cima": 1.31,
+   "cima_pubblicata": 1.47,
+   "metri": 549,
+   "cella_m": 0.26,
+   "W": 344,
+   "B_shift": 2,
+   "posizioni": 4306
+  },
+  "spostamento dei pixel (dichiarato)": {
+   "r_fermo": 0.779,
+   "r": 0.78,
+   "spostamento": [
+    0,
+    -0.77
+   ],
+   "caso95": 0.321,
+   "caso_massimo": 0.431,
+   "r_da_20m": 0.791,
+   "caso95_da_20m": 0.335,
+   "cima": 1.52,
+   "cima_pubblicata": 1.47,
+   "metri": 549,
+   "cella_m": 0.26,
+   "W": 344,
+   "B_shift": 2,
+   "posizioni": 4306
+  },
+  "filtri B/2 (testo)": {
+   "r_fermo": 0.774,
+   "r": 0.775,
+   "spostamento": [
+    0,
+    -0.51
+   ],
+   "caso95": 0.289,
+   "caso_massimo": 0.427,
+   "r_da_20m": 0.778,
+   "caso95_da_20m": 0.285,
+   "cima": 1.31,
+   "cima_pubblicata": 1.47,
+   "metri": 549,
+   "cella_m": 0.51,
+   "W": 2153,
+   "B_shift": 2,
+   "posizioni": 2152
+  },
+  "master e slave a 0,077 B (Fig. 7)": {
+   "r_fermo": 0.224,
+   "r": 0.314,
+   "spostamento": [
+    0,
+    6.13
+   ],
+   "caso95": 0.186,
+   "caso_massimo": 0.343,
+   "r_da_20m": 0.474,
+   "caso95_da_20m": 0.255,
+   "cima": 13.12,
+   "cima_pubblicata": 1.47,
+   "metri": 549,
+   "cella_m": 0.26,
+   "W": 344,
+   "B_shift": 332,
+   "posizioni": 4306
+  },
+  "tutto come dichiarato": {
+   "r_fermo": 0.166,
+   "r": 0.207,
+   "spostamento": [
+    0,
+    4.83
+   ],
+   "caso95": 0.15,
+   "caso_massimo": 0.307,
+   "r_da_20m": 0.365,
+   "caso95_da_20m": 0.236,
+   "cima": 12.81,
+   "cima_pubblicata": 1.48,
+   "metri": 549,
+   "cella_m": 0.6,
+   "W": 2153,
+   "B_shift": 332,
+   "posizioni": 1822
+  },
+  "295 posizioni lontane": {
+   "r_fermo": 0.028,
+   "r": 0.108,
+   "spostamento": [
+    1,
+    9.16
+   ],
+   "caso95": 0.193,
+   "caso_massimo": 0.226,
+   "r_da_20m": 0.192,
+   "caso95_da_20m": 0.399,
+   "cima": 1.03,
+   "cima_pubblicata": 1.11,
+   "ricetta_intera_stessa_fascia": 0.408,
+   "metri": 36,
+   "cella_m": 0.25,
+   "W": 344,
+   "B_shift": 2,
+   "posizioni": 288
+  },
+  "295 posizioni vicine": {
+   "r_fermo": 0.592,
+   "r": 0.592,
+   "spostamento": [
+    0,
+    0.0
+   ],
+   "caso95": 0.218,
+   "caso_massimo": 0.333,
+   "r_da_20m": 0.602,
+   "caso95_da_20m": 0.218,
+   "cima": 1.31,
+   "cima_pubblicata": 1.47,
+   "metri": 544,
+   "cella_m": 3.73,
+   "W": 344,
+   "B_shift": 2,
+   "posizioni": 295
+  },
+  "bordi a coseno": {
+   "r_fermo": 0.087,
+   "r": 0.087,
+   "spostamento": [
+    0,
+    0.0
+   ],
+   "caso95": 0.156,
+   "caso_massimo": 0.318,
+   "r_da_20m": 0.227,
+   "caso95_da_20m": 0.193,
+   "cima": 692.84,
+   "cima_pubblicata": 1.47,
+   "metri": 549,
+   "cella_m": 0.26,
+   "W": 344,
+   "B_shift": 2,
+   "posizioni": 4306
+  },
+  "bordi di Hamming": {
+   "r_fermo": 0.246,
+   "r": 0.464,
+   "spostamento": [
+    0,
+    3.83
+   ],
+   "caso95": 0.225,
+   "caso_massimo": 0.362,
+   "r_da_20m": 0.8,
+   "caso95_da_20m": 0.299,
+   "cima": 10.37,
+   "cima_pubblicata": 1.47,
+   "metri": 549,
+   "cella_m": 0.26,
+   "W": 344,
+   "B_shift": 2,
+   "posizioni": 4306
+  },
+  "punti saturi come stampati": {
+   "r_fermo": 0.79,
+   "r": 0.791,
+   "spostamento": [
+    0,
+    -0.26
+   ],
+   "caso95": 0.302,
+   "caso_massimo": 0.461,
+   "r_da_20m": 0.793,
+   "caso95_da_20m": 0.302,
+   "cima": 1.28,
+   "cima_pubblicata": 1.47,
+   "metri": 549,
+   "cella_m": 0.26,
+   "W": 344,
+   "B_shift": 2,
+   "posizioni": 4306
+  },
+  "linee senza ritocchi": {
+   "r_fermo": 0.79,
+   "r": 0.791,
+   "spostamento": [
+    0,
+    -0.51
+   ],
+   "caso95": 0.308,
+   "caso_massimo": 0.474,
+   "r_da_20m": 0.794,
+   "caso95_da_20m": 0.306,
+   "cima": 1.31,
+   "cima_pubblicata": 1.47,
+   "metri": 549,
+   "cella_m": 0.26,
+   "W": 344,
+   "B_shift": 2,
+   "posizioni": 4306
+  }
+ }
+}

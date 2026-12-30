@@ -1,0 +1,78 @@
+{
+ "rampe": {
+  "31b, striscia in alto (tag 1)": {
+   "pendenza": -1.06,
+   "gradi": 46.6
+  },
+  "31b, striscia rossa (tag 1)": {
+   "pendenza": -1.06,
+   "gradi": 46.7
+  },
+  "32b, striscia rossa (tag 2)": {
+   "pendenza": 0.99,
+   "gradi": 44.7
+  }
+ },
+ "linee": {
+  "30b": {
+   "disegnata": {
+    "r": 0.122,
+    "caso95": 0.167,
+    "caso_massimo": 0.256
+   },
+   "usata": {
+    "r": 0.82,
+    "caso95": 0.186,
+    "caso_massimo": 0.384
+   }
+  },
+  "33b": {
+   "disegnata": {
+    "r": 0.054,
+    "caso95": 0.137,
+    "caso_massimo": 0.18
+   },
+   "usata": {
+    "r": 0.714,
+    "caso95": 0.148,
+    "caso_massimo": 0.238
+   },
+   "disegnata in 34a": {
+    "r": 0.544,
+    "caso95": 0.144,
+    "caso_massimo": 0.256
+   }
+  },
+  "34b": {
+   "disegnata": {
+    "r": -0.038,
+    "caso95": 0.141,
+    "caso_massimo": 0.201
+   },
+   "usata": {
+    "r": 0.664,
+    "caso95": 0.212,
+    "caso_massimo": 0.293
+   },
+   "disegnata in 33a": {
+    "r": 0.235,
+    "caso95": 0.184,
+    "caso_massimo": 0.295
+   }
+  }
+ },
+ "mastabe": {
+  "r": 0.89,
+  "distanza_prevista_px": 535,
+  "distanza_del_massimo_px": 530,
+  "altre_fasce": 56,
+  "r_altre_massimo": 0.37,
+  "passo_dei_denti_px": 45.0,
+  "passo_delle_mastabe_px": 44.4
+ },
+ "copia_24b_37b": {
+  "r_specchiata": 0.87,
+  "parte_della_37b": 0.53,
+  "r_non_specchiata": 0.01
+ }
+}
